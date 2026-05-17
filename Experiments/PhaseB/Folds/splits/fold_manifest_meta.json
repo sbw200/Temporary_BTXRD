@@ -1,0 +1,11 @@
+{
+  "requested_k": 5,
+  "effective_k": 5,
+  "random_state": 42,
+  "class_counts_dev": {
+    "malignant": 278,
+    "benign": 1215,
+    "no_tumor": 1502
+  },
+  "n_test": 751
+}

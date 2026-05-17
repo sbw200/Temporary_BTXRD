@@ -1,0 +1,13 @@
+torch
+torchvision
+pandas
+numpy
+matplotlib 
+scikit-learn 
+opencv-python 
+seaborn 
+tqdm
+albumentations
+openpyxl
+statsmodels
+umap-learn

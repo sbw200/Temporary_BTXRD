@@ -1,0 +1,2 @@
+cd "/home/muhammad_jabbar/saad_data/Term 251/Experiments"
+source ./experiments/bin/activate
