@@ -1,0 +1,3 @@
+Model,Method,Class,N,PG,AL,RMA
+efficientnet_b6,hirescam,Benign,20,0.35,0.322,0.322
+efficientnet_b6,hirescam,Malignant,10,0.8,0.532,0.532

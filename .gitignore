@@ -1,16 +1,22 @@
-# environments
+# =========================
+# Python environments
+# =========================
 .venv/
 venv/
 env/
 Experiments/experiments/
 
-# caches
+# =========================
+# Python cache / notebook cache
+# =========================
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
 **/.ipynb_checkpoints/
 
-# model files
+# =========================
+# Model checkpoints only
+# =========================
 *.pt
 *.pth
 *.ckpt
@@ -19,16 +25,24 @@ __pycache__/
 *.pkl
 *.joblib
 
-# big generated outputs only
-CAM/outputs_smallpixel/
-**/outputs/
-**/outputs_smallpixel/
-
-# checkpoints folders only
-**/checkpoints/
-**/checkpoints_CLAHE/
-**/CAM/checkpoints/
-
-# secrets / noise
+# =========================
+# Secrets / logs
+# =========================
 .env
 nohup.out
+*.log
+
+# =========================
+# Large compressed artifacts
+# =========================
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+
+# =========================
+# Optional large numpy caches
+# =========================
+*.npy
+*.npz
