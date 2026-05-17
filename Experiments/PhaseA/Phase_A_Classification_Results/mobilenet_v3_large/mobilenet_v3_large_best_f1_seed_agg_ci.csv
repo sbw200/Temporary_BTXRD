@@ -1,0 +1,3 @@
+model,metric,mean,ci95_halfwidth,report
+MobileNet_V3_Large,val_acc,0.8420772303595208,0.012838751946998683,0.8421 ± 0.0128
+MobileNet_V3_Large,val_macro_f1,0.8172650149111027,0.01957062164447032,0.8173 ± 0.0196

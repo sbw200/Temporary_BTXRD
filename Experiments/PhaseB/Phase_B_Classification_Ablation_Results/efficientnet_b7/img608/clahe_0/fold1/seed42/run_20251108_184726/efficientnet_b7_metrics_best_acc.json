@@ -1,0 +1,37 @@
+{
+  "val_loss": 0.4461385454899532,
+  "val_acc": 0.9098497495826378,
+  "val_macro_f1": 0.8947902369883344,
+  "val_auroc": null,
+  "val_precision_macro": 0.892534112778829,
+  "val_recall_macro": 0.8977709190672153,
+  "val_precision_weighted": 0.9099796918222511,
+  "val_recall_weighted": 0.9098497495826378,
+  "val_precision_micro": 0.9098497495826378,
+  "val_recall_micro": 0.9098497495826378,
+  "val_precision_per_class": [
+    0.9193548387096774,
+    0.9134199134199135,
+    0.8448275862068966
+  ],
+  "val_recall_per_class": [
+    0.95,
+    0.8683127572016461,
+    0.875
+  ],
+  "val_acc_per_class": [
+    0.95,
+    0.8683127572016461,
+    0.875
+  ],
+  "val_support_per_class": [
+    300,
+    243,
+    56
+  ],
+  "val_f1_per_class": [
+    0.9344262295081968,
+    0.890295358649789,
+    0.8596491228070176
+  ]
+}

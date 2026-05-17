@@ -1,0 +1,4 @@
+Model,Backbone,Fold,Seed,N (all),N (malig),"UMAP Δ (pairwise mean, all)",±95% CI (all),"UMAP Δ (pairwise mean, malignant)",±95% CI (malignant),UMAP centroid shift (malignant),"UMAP silhouette (Base+CLAHE, all classes)",Ellipse area ratio (malignant)  CLAHE/Base
+"ConvNeXt Large (seed 42, fold 3)",ConvNeXt_Large,3,42,751,64,3.40,0.13,2.87,0.91,1.22,0.42,1.79
+"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,2,42,751,64,7.22,0.16,3.74,1.18,2.49,0.29,0.34
+"EfficientNet-B7 (seed 42, fold 1)",efficientnet_b7,1,42,751,64,19.80,0.44,5.47,1.76,3.47,-0.02,0.89

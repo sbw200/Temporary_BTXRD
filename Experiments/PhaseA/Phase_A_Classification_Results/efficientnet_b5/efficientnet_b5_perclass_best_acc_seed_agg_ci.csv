@@ -1,0 +1,10 @@
+model,tag,Class,metric,mean,ci95_halfwidth,report,n_seeds
+efficientnet_b5,best_acc,B-tumor,Accuracy,0.9033288948069244,0.0036223029595646716,0.9033 ± 0.0036,5
+efficientnet_b5,best_acc,B-tumor,Precision,0.8967203879896906,0.012223879212382216,0.8967 ± 0.0122,5
+efficientnet_b5,best_acc,B-tumor,Recall,0.8658064516129033,0.024132132862067168,0.8658 ± 0.0241,5
+efficientnet_b5,best_acc,M-tumor,Accuracy,0.973901464713715,0.007263447578827353,0.9739 ± 0.0073,5
+efficientnet_b5,best_acc,M-tumor,Precision,0.8981629387935246,0.06568350710186444,0.8982 ± 0.0657,5
+efficientnet_b5,best_acc,M-tumor,Recall,0.784375,0.03187909596835581,0.7844 ± 0.0319,5
+efficientnet_b5,best_acc,Normal,Accuracy,0.9150466045272969,0.0042795839823329684,0.9150 ± 0.0043,5
+efficientnet_b5,best_acc,Normal,Precision,0.896073428467657,0.014699780118320738,0.8961 ± 0.0147,5
+efficientnet_b5,best_acc,Normal,Recall,0.9400530503978782,0.013499490564942707,0.9401 ± 0.0135,5

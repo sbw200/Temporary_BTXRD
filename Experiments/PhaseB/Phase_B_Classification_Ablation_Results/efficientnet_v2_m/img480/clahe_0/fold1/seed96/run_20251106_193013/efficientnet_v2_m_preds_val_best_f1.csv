@@ -1,0 +1,600 @@
+image_id,y_true,y_pred,p_no_tumor,p_benign,p_malignant,tumor_name,correct,model_name,fold_id,seed,clahe,epoch,run_tag
+IMG000007.jpeg,2,2,0.02965,0.000796,0.9697,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000011.jpeg,2,2,0.001516,0.00942,0.9893,other mt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000014.jpeg,2,2,0.002008,0.001498,0.9966,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000018.jpeg,2,2,0.001935,0.0004547,0.9976,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000022.jpeg,2,0,0.928,0.0674,0.004593,other mt,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000028.jpeg,2,2,0.000854,0.0002506,0.999,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000040.jpeg,2,2,6.974e-05,0.0004628,0.9995,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000046.jpeg,2,2,5e-07,1.73e-05,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000051.jpeg,2,2,0.2023,0.1001,0.6978,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000060.jpeg,2,2,0.000451,0.00027,0.9995,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000063.jpeg,2,2,3.064e-05,8.38e-05,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000075.jpeg,2,2,7.18e-05,5.466e-05,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000086.jpeg,2,2,1.43e-06,7.75e-06,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000093.jpeg,2,2,0.001109,2.94e-05,0.999,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000097.jpeg,2,2,4.65e-06,2.57e-05,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000099.jpeg,2,2,4.065e-05,0.001008,0.999,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000109.jpeg,2,2,0.0001108,4.727e-05,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000118.jpeg,2,2,4.7e-06,9.03e-05,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000122.jpeg,2,2,6.26e-06,3.546e-05,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000125.jpeg,2,2,0.001827,0.1743,0.8237,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000127.jpeg,2,2,0.004818,0.002045,0.993,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000130.jpeg,2,2,0.0001631,0.0002269,0.9995,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000133.jpeg,2,2,0.0787,0.4377,0.4836,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000134.jpeg,2,2,0.07556,0.0289,0.8955,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000138.jpeg,2,2,4.77e-06,0.0007157,0.9995,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000143.jpeg,2,2,7.07e-05,0.0003169,0.9995,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000153.jpeg,2,2,3.2e-06,3.654e-05,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000157.jpeg,2,2,3.06e-05,1.75e-05,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000159.jpeg,2,2,1.8e-06,1.06e-05,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000168.jpeg,2,2,0.00011325,4.49e-05,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000184.jpeg,2,2,1.82e-05,0.0001117,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000188.jpeg,2,2,0.000258,0.1907,0.809,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000190.jpeg,2,2,2.11e-05,2.21e-05,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000213.jpeg,2,2,0.001077,0.2466,0.7524,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000218.jpeg,2,2,0.000553,0.0189,0.9805,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000223.jpeg,2,1,1.967e-05,1.0,3.75e-05,other mt,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000237.jpeg,1,0,0.9805,0.01974,1.78e-05,simple bone cyst,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000246.jpeg,1,0,0.9893,0.010796,5.79e-05,synovial osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000254.jpeg,1,0,0.9126,0.0876,5.436e-05,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000261.jpeg,1,1,0.004147,0.9956,3.91e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000264.jpeg,1,1,2.32e-05,1.0,4.107e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000265.jpeg,1,1,0.0,1.0,6e-08,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000268.jpeg,1,1,3e-07,1.0,5.25e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000275.jpeg,1,1,0.0,1.0,3e-07,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000281.jpeg,1,1,0.02959,0.97,0.0003865,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000294.jpeg,1,1,0.006866,0.9927,0.000478,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000295.jpeg,1,1,0.00312,0.9966,0.000245,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000303.jpeg,1,1,0.00805,0.9917,0.000405,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000305.jpeg,1,1,3.6e-07,1.0,2.15e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000324.jpeg,1,0,0.943,0.05728,7.98e-05,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000326.jpeg,1,1,0.02542,0.974,0.0004916,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000344.jpeg,1,1,5e-07,1.0,3.46e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000357.jpeg,1,1,0.0,1.0,2.5e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000360.jpeg,1,1,0.0,1.0,2e-07,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000362.jpeg,1,1,9.6e-06,1.0,2.277e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000365.jpeg,1,0,1.0,5.096e-05,9.06e-06,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000367.jpeg,1,1,0.1787,0.8203,0.0007887,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000374.jpeg,1,1,0.0,1.0,1e-07,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000379.jpeg,1,0,0.988,0.01194,6.63e-05,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000386.jpeg,1,0,0.9785,0.02126,7.97e-05,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000397.jpeg,1,1,0.0,1.0,2.4e-07,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000401.jpeg,1,1,0.0,1.0,2.4e-07,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000404.jpeg,1,1,7.427e-05,1.0,4.55e-05,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000408.jpeg,1,1,0.467,0.532,0.000636,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000409.jpeg,1,1,1.67e-06,1.0,3.34e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000410.jpeg,1,1,0.00132,0.9985,5.8e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000415.jpeg,1,1,2.2e-06,1.0,0.0001229,giant cell tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000420.jpeg,1,1,0.001351,0.9985,3.684e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000425.jpeg,1,1,0.0007806,0.999,8.95e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000434.jpeg,1,0,0.995,0.00501,5.5e-06,simple bone cyst,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000440.jpeg,1,1,0.00392,0.9956,0.0003211,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000442.jpeg,1,1,2.28e-05,1.0,4.43e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000449.jpeg,1,1,0.11664,0.8833,0.00014,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000450.jpeg,1,0,0.986,0.01411,8.07e-05,multiple osteochondromas,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000451.jpeg,1,1,0.00276,0.997,0.0001235,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000453.jpeg,1,0,1.0,7.313e-05,1.25e-06,simple bone cyst,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000456.jpeg,1,1,0.0,1.0,6e-08,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000466.jpeg,1,1,0.00010127,0.9995,0.00025,giant cell tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000469.jpeg,1,1,0.02019,0.9746,0.005432,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000472.jpeg,1,1,0.001209,0.9985,5.513e-05,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000479.jpeg,1,1,0.008446,0.991,0.0001534,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000500.jpeg,1,1,0.011406,0.951,0.0373,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000502.jpeg,1,1,0.01584,0.984,0.0001411,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000506.jpeg,1,1,0.01038,0.961,0.0289,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000508.jpeg,1,0,0.9375,0.06213,0.0002315,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000510.jpeg,1,0,0.9985,0.00118,9.23e-05,simple bone cyst,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000513.jpeg,1,0,0.9927,0.00735,1.836e-05,other bt,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000514.jpeg,1,1,1.6e-06,1.0,1.955e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000525.jpeg,1,1,0.000446,0.988,0.01155,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000545.jpeg,1,1,0.0195,0.9805,0.0001293,osteofibroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000548.jpeg,1,1,7.874e-05,0.9995,0.0003374,osteofibroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000556.jpeg,1,1,0.03696,0.963,0.0002472,giant cell tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000557.jpeg,1,1,0.02641,0.973,0.0005236,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000570.jpeg,1,1,3.22e-05,1.0,2.617e-05,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000587.jpeg,1,0,0.9966,0.003632,2.193e-05,other bt,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000591.jpeg,1,0,0.625,0.3743,0.0005984,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000594.jpeg,1,1,0.001604,0.9985,3.42e-05,osteofibroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000599.jpeg,1,1,1.4e-06,1.0,3.517e-05,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000608.jpeg,2,2,7.564e-05,0.001343,0.9985,other mt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000611.jpeg,1,1,6e-07,1.0,2.5e-06,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000621.jpeg,1,1,0.007706,0.9917,0.000389,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000643.jpeg,1,1,0.112,0.8877,0.0001259,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000645.jpeg,1,1,0.02972,0.9697,0.0004048,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000661.jpeg,1,1,0.0,1.0,9.5e-07,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000684.jpeg,1,1,0.0002623,0.9995,0.0001451,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000685.jpeg,1,1,5.66e-06,1.0,3.87e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000689.jpeg,1,0,0.571,0.4282,0.000946,simple bone cyst,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000690.jpeg,1,0,0.981,0.01881,9.3e-06,simple bone cyst,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000694.jpeg,1,1,5.84e-06,1.0,2.71e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000696.jpeg,1,1,1.48e-05,1.0,7.087e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000700.jpeg,1,1,3.5e-06,1.0,1.365e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000713.jpeg,1,0,0.991,0.008484,0.0001277,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000718.jpeg,1,1,0.0,1.0,5e-07,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000726.jpeg,1,1,2.87e-05,1.0,0.00010955,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000728.jpeg,1,1,0.0002359,0.9995,3.535e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000730.jpeg,1,0,0.6416,0.352,0.00641,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000735.jpeg,1,0,0.7886,0.2106,0.0008407,multiple osteochondromas,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000736.jpeg,1,1,4.5e-06,1.0,1.08e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000743.jpeg,1,1,7e-07,1.0,1.09e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000749.jpeg,1,1,1e-07,1.0,1.25e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000771.jpeg,1,1,8.5e-06,1.0,0.0001198,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000776.jpeg,1,1,0.01003,0.9897,0.0002309,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000777.jpeg,1,1,1e-07,1.0,5.96e-06,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000780.jpeg,1,1,1.21e-05,1.0,1.186e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000781.jpeg,1,1,0.0002086,0.9995,0.000451,giant cell tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000787.jpeg,1,0,0.5244,0.4714,0.004128,other bt,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000791.jpeg,1,0,0.997,0.00237,0.000379,other bt,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000792.jpeg,1,1,2.86e-06,0.9995,0.0002453,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000798.jpeg,1,1,3.76e-06,1.0,0.0002161,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000800.jpeg,1,1,0.02112,0.941,0.03772,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000809.jpeg,1,1,2.384e-05,0.9995,0.000555,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000824.jpeg,1,0,0.9683,0.02162,0.00991,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000825.jpeg,1,1,0.000588,0.995,0.004505,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000826.jpeg,1,1,0.0002036,0.9717,0.02821,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000833.jpeg,1,1,0.001376,0.7817,0.217,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000840.jpeg,1,1,5.36e-06,1.0,1.27e-05,giant cell tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000845.jpeg,1,0,0.9834,0.01636,5.85e-05,other bt,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000857.jpeg,1,1,0.00276,0.997,0.0001346,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000858.jpeg,1,1,1e-07,1.0,1.5e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000868.jpeg,1,1,0.000113,1.0,0.0001106,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000873.jpeg,1,1,7e-07,1.0,1.276e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000876.jpeg,1,1,6.85e-06,1.0,1.14e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000877.jpeg,1,1,0.00306,0.997,9.77e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000887.jpeg,1,1,1.127e-05,1.0,9.83e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000892.jpeg,1,1,0.0,1.0,2e-07,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000893.jpeg,1,1,6.6e-07,1.0,1.2e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000896.jpeg,1,0,0.5347,0.4646,0.000489,other bt,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000898.jpeg,1,1,1.43e-06,1.0,9.54e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000901.jpeg,1,1,0.001626,0.996,0.002222,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000903.jpeg,1,1,2.724e-05,1.0,9.66e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000906.jpeg,1,1,5.5e-06,1.0,9.06e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000910.jpeg,1,1,8.3e-07,1.0,7.03e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000912.jpeg,1,1,5.895e-05,1.0,1.794e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000913.jpeg,1,1,0.0,1.0,3e-07,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000919.jpeg,1,0,0.819,0.1809,6.473e-05,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000937.jpeg,1,1,8.6e-06,1.0,1.6e-06,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000938.jpeg,1,1,3.1e-06,1.0,6.6e-07,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000943.jpeg,1,1,7.2e-06,1.0,4.9e-05,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000947.jpeg,1,1,3.31e-05,0.993,0.00704,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000954.jpeg,1,1,8.2e-06,1.0,4.363e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000955.jpeg,1,1,5e-07,1.0,1.53e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000974.jpeg,1,1,0.001039,0.999,3.8e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000975.jpeg,1,1,5.22e-05,0.9995,0.000656,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000976.jpeg,1,1,8.607e-05,0.999,0.001,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000977.jpeg,1,1,0.0003133,0.9653,0.03427,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000978.jpeg,1,1,0.001071,0.975,0.02379,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG000982.jpeg,1,1,8e-07,1.0,1.95e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001015.jpeg,1,1,0.0001563,1.0,6.96e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001019.jpeg,1,1,0.01321,0.987,3.165e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001021.jpeg,1,1,0.00564,0.994,1.38e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001029.jpeg,1,1,3.6e-07,1.0,1.7e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001033.jpeg,1,1,6.6e-07,1.0,2.15e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001045.jpeg,1,1,3e-07,1.0,1.4e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001047.jpeg,1,1,3e-06,1.0,4.35e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001052.jpeg,1,0,0.7915,0.2076,0.001034,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001066.jpeg,1,1,4.1e-06,1.0,4.77e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001075.jpeg,1,1,0.1719,0.828,8.726e-05,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001077.jpeg,1,1,2e-07,1.0,3.8e-06,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001091.jpeg,1,1,0.00063,0.999,0.0001403,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001093.jpeg,1,1,5.066e-05,1.0,1.21e-05,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001121.jpeg,1,1,2.4e-07,1.0,9.3e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001123.jpeg,1,1,0.3853,0.6147,5.94e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001124.jpeg,1,1,0.265,0.734,0.001351,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001126.jpeg,1,1,0.0002333,0.9434,0.05655,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001128.jpeg,1,1,0.001241,0.9985,9.3e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001137.jpeg,1,1,0.0001266,1.0,1.29e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001144.jpeg,1,1,0.00118,0.9985,0.0001487,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001147.jpeg,1,1,0.1638,0.836,5.656e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001152.jpeg,1,0,0.875,0.125,3.51e-05,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001153.jpeg,1,1,2.5e-06,1.0,1.39e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001159.jpeg,1,1,8.416e-05,1.0,8.05e-06,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001168.jpeg,1,1,0.003386,0.9688,0.02798,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001169.jpeg,1,1,5e-07,1.0,5.25e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001180.jpeg,1,1,2e-07,1.0,1.574e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001185.jpeg,1,1,9.95e-06,1.0,5.4e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001190.jpeg,1,1,7.59e-05,1.0,4.25e-05,synovial osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001193.jpeg,1,1,5.7e-06,1.0,9e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001206.jpeg,1,1,1.377e-05,1.0,1e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001213.jpeg,1,1,0.0007215,0.999,3.63e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001216.jpeg,1,1,5e-07,1.0,0.0001105,synovial osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001221.jpeg,1,1,1.51e-05,1.0,4.685e-05,synovial osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001225.jpeg,1,1,0.01694,0.705,0.278,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001227.jpeg,1,1,2e-07,1.0,2.74e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001237.jpeg,1,1,0.00212,0.998,2.843e-05,synovial osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001251.jpeg,1,1,0.0795,0.778,0.1425,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001265.jpeg,1,1,1.44e-05,1.0,3.37e-05,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001268.jpeg,1,1,7.03e-06,1.0,1.32e-05,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001272.jpeg,1,0,0.983,0.01685,7.94e-05,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001274.jpeg,1,1,7e-06,1.0,5.7e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001284.jpeg,1,1,1.997e-05,1.0,0.0002165,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001285.jpeg,1,1,0.0002415,0.9995,7.17e-05,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001313.jpeg,1,1,0.01204,0.988,6.5e-05,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001320.jpeg,1,1,0.002867,0.996,0.0009556,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001321.jpeg,1,0,0.5825,0.4136,0.00375,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001324.jpeg,1,1,6.26e-06,1.0,2.7e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001326.jpeg,1,1,1.9e-06,1.0,3.475e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001327.jpeg,1,1,7.57e-06,1.0,1.13e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001339.jpeg,1,1,2.855e-05,1.0,1.013e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001359.jpeg,1,1,0.01776,0.9766,0.005795,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001360.jpeg,1,1,0.0,1.0,6e-08,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001367.jpeg,1,1,1.67e-06,1.0,0.0001936,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001370.jpeg,1,1,2.545e-05,1.0,0.0001303,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001373.jpeg,2,2,0.0001754,0.001978,0.998,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001382.jpeg,1,1,0.00203,0.997,0.0009255,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001387.jpeg,1,1,0.000144,1.0,9.4e-06,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001388.jpeg,1,1,0.000822,0.7944,0.205,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001400.jpeg,1,1,0.0998,0.899,0.00123,giant cell tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001402.jpeg,2,2,5.06e-05,0.0003102,0.9995,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001415.jpeg,2,2,0.001135,0.000496,0.9985,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001432.jpeg,2,2,0.0003011,0.00204,0.9976,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001466.jpeg,1,1,0.004078,0.9956,0.0003905,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001467.jpeg,1,1,5.4e-07,1.0,3.28e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001474.jpeg,2,2,0.0001535,6.074e-05,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001475.jpeg,2,2,3.25e-05,7.1e-05,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001482.jpeg,2,2,5.86e-05,0.0002378,0.9995,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001484.jpeg,1,1,1.17e-05,1.0,5.99e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001490.jpeg,1,1,0.004158,0.994,0.001575,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001496.jpeg,1,1,2.646e-05,1.0,0.000168,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001497.jpeg,1,1,1.11e-05,1.0,0.0001222,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001503.jpeg,1,1,3.636e-05,1.0,8.14e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001505.jpeg,2,2,3.23e-05,0.0004141,0.9995,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001506.jpeg,1,1,0.261,0.7373,0.001638,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001512.jpeg,1,1,0.459,0.5376,0.00324,giant cell tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001519.jpeg,1,0,0.922,0.0775,0.0006847,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001527.jpeg,1,1,0.0,1.0,5.4e-07,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001533.jpeg,2,2,5.037e-05,3.01e-05,1.0,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001534.jpeg,2,2,0.0004494,0.0001082,0.9995,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001536.jpeg,1,2,5.513e-05,0.08484,0.915,osteochondroma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001553.jpeg,1,1,8.53e-05,1.0,6.45e-05,giant cell tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001557.jpeg,1,1,0.2047,0.795,0.00062,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001558.jpeg,2,2,0.0001622,0.003334,0.9966,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001562.jpeg,1,1,0.1323,0.865,0.00231,giant cell tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001565.jpeg,1,1,0.0,1.0,6e-08,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001568.jpeg,1,1,8.094e-05,1.0,5.215e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001569.jpeg,1,1,3.9e-06,1.0,8.583e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001576.jpeg,2,1,8.82e-05,0.9673,0.0326,osteosarcoma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001578.jpeg,2,0,0.709,0.289,0.001704,osteosarcoma,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001588.jpeg,1,1,2e-07,1.0,7.75e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001606.jpeg,1,1,6e-08,1.0,2.64e-05,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001607.jpeg,1,1,0.03708,0.9624,0.0003383,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001610.jpeg,1,1,0.0001702,0.9995,0.000205,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001616.jpeg,1,1,3.254e-05,1.0,5.084e-05,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001618.jpeg,1,1,0.000502,0.999,0.0004294,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001635.jpeg,1,1,7.2e-06,1.0,0.0001398,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001642.jpeg,1,1,0.0,1.0,2e-07,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001644.jpeg,1,1,2.4e-07,1.0,2.32e-05,osteofibroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001648.jpeg,1,1,0.01087,0.989,0.0005574,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001649.jpeg,2,2,1.645e-05,0.00404,0.996,osteosarcoma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001651.jpeg,1,1,0.0001222,1.0,1.87e-05,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001665.jpeg,1,1,0.0005465,0.9995,0.00010425,osteofibroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001701.jpeg,1,1,0.259,0.7393,0.001555,giant cell tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001702.jpeg,1,1,3.21e-05,1.0,7e-06,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001721.jpeg,1,1,8.3e-07,1.0,1.43e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001724.jpeg,1,0,0.9873,0.002752,0.00994,other bt,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001729.jpeg,1,1,0.0001565,0.9995,0.00011367,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001731.jpeg,1,1,8e-07,1.0,7.9e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001740.jpeg,2,1,0.03096,0.964,0.005352,other mt,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001742.jpeg,1,1,2.5e-06,0.9883,0.01172,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001745.jpeg,1,1,0.00034,0.9956,0.00409,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001747.jpeg,2,1,0.01776,0.8887,0.09375,other mt,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001749.jpeg,1,1,0.0003219,0.9995,6.76e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001756.jpeg,1,1,3.266e-05,1.0,0.0002111,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001765.jpeg,1,1,0.0005164,0.9995,0.0001163,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001789.jpeg,1,1,1e-06,1.0,1.43e-06,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001797.jpeg,1,1,5.484e-05,1.0,1.854e-05,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001799.jpeg,1,1,8.3e-07,1.0,1.43e-05,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001804.jpeg,1,1,0.0001777,0.9995,0.0005193,giant cell tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001812.jpeg,2,1,0.1456,0.8276,0.02661,other mt,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001814.jpeg,1,1,0.0934,0.9062,0.0001657,other bt,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001817.jpeg,1,1,0.0008507,0.999,0.0002339,giant cell tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001823.jpeg,1,1,0.01041,0.989,0.0009727,osteochondroma,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001827.jpeg,2,0,0.9756,0.02171,0.002516,other mt,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001831.jpeg,1,1,2.366e-05,1.0,5.99e-05,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001833.jpeg,1,1,6.6e-07,1.0,0.0002191,multiple osteochondromas,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001839.jpeg,1,2,8.01e-05,0.01381,0.9863,multiple osteochondromas,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001842.jpeg,1,1,2.4e-07,1.0,0.0001717,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001849.jpeg,1,1,1.45e-05,0.9985,0.001522,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001860.jpeg,1,1,0.1338,0.854,0.01206,simple bone cyst,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001865.jpeg,2,1,0.1175,0.8774,0.00492,other mt,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001876.jpeg,0,0,1.0,4.95e-06,1.55e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001886.jpeg,0,0,0.9697,0.02737,0.002783,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001888.jpeg,0,0,1.0,1.97e-05,3e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001893.jpeg,0,0,0.9995,0.0003605,6.473e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001910.jpeg,0,0,0.8496,0.1505,6.85e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001918.jpeg,0,0,1.0,1.13e-06,3e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001922.jpeg,0,1,0.2832,0.7163,0.0002766,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001930.jpeg,0,0,1.0,6.5e-06,6e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001956.jpeg,0,0,1.0,1.73e-05,1.13e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001963.jpeg,0,0,1.0,1e-05,1.97e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001964.jpeg,0,0,0.9927,0.007088,1.14e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001966.jpeg,0,0,1.0,2.74e-06,5.4e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001970.jpeg,0,0,1.0,0.0001615,8.9e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001973.jpeg,0,0,0.8813,0.1157,0.003044,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001978.jpeg,0,0,1.0,1.7e-05,1.2e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001982.jpeg,0,0,0.995,0.00452,0.0001866,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001988.jpeg,0,0,1.0,2.07e-05,2.3e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG001989.jpeg,0,0,1.0,4.3e-05,9.4e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002002.jpeg,0,0,0.9995,0.0002136,3.564e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002004.jpeg,0,0,1.0,0.0001831,4.63e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002008.jpeg,0,0,1.0,3.53e-05,4.06e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002011.jpeg,0,0,1.0,0.000214,5.84e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002012.jpeg,0,0,1.0,2e-07,1e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002015.jpeg,0,0,0.9995,0.0001739,0.0001473,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002024.jpeg,0,0,1.0,4.095e-05,2.1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002028.jpeg,0,1,0.4678,0.532,0.0001563,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002035.jpeg,0,0,1.0,4.685e-05,2.3e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002049.jpeg,0,0,1.0,5.66e-06,2.4e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002061.jpeg,0,0,1.0,2.44e-06,2.1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002065.jpeg,0,0,1.0,6e-08,6e-08,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002070.jpeg,0,0,0.877,0.12317,2.63e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002073.jpeg,0,0,0.996,0.00397,1.99e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002074.jpeg,0,0,1.0,0.000213,2.1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002079.jpeg,0,0,1.0,7.1e-05,6.5e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002082.jpeg,0,0,1.0,1.3e-06,2e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002090.jpeg,0,1,0.4082,0.591,0.0007668,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002092.jpeg,0,0,0.84,0.1586,0.001716,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002093.jpeg,0,0,1.0,1.18e-05,2.44e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002100.jpeg,0,0,1.0,3e-07,2.4e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002106.jpeg,0,0,0.99,0.00969,0.0001217,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002109.jpeg,0,0,1.0,9.5e-07,1.1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002113.jpeg,0,0,1.0,2.4e-06,2.3e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002120.jpeg,0,0,1.0,5e-07,5e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002122.jpeg,0,0,1.0,1.85e-06,3.6e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002128.jpeg,0,0,1.0,2.384e-05,2.7e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002141.jpeg,0,0,1.0,6.527e-05,2.93e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002149.jpeg,0,0,1.0,2.73e-05,8.1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002151.jpeg,0,0,1.0,4.506e-05,9.6e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002164.jpeg,0,1,0.01389,0.986,0.0004237,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002169.jpeg,0,0,1.0,1.1e-06,8e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002176.jpeg,0,0,1.0,2e-07,6e-08,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002179.jpeg,0,0,1.0,2.4e-07,6e-08,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002181.jpeg,0,0,1.0,6.735e-05,3.9e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002202.jpeg,0,0,0.989,0.01011,0.000932,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002208.jpeg,0,0,1.0,1.043e-05,9e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002209.jpeg,0,0,1.0,0.0001523,2.2e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002214.jpeg,0,0,0.923,0.07416,0.002748,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002228.jpeg,0,0,1.0,2.617e-05,5.1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002236.jpeg,0,0,1.0,2.39e-05,2.3e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002237.jpeg,0,2,0.1307,0.01416,0.855,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002238.jpeg,0,0,0.995,0.004765,1.08e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002252.jpeg,0,0,1.0,0.0,1e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002253.jpeg,0,0,0.9995,0.00052,8.34e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002254.jpeg,0,0,1.0,1e-07,2e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002255.jpeg,0,0,1.0,0.0001566,4.7e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002265.jpeg,0,0,1.0,0.0001411,2.37e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002266.jpeg,0,0,0.9985,0.000698,0.000776,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002271.jpeg,0,0,1.0,6.6e-06,3.76e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002272.jpeg,0,0,1.0,1.824e-05,1.43e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002282.jpeg,0,0,1.0,3.3e-06,2e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002299.jpeg,0,0,0.991,0.00817,0.0005803,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002308.jpeg,0,0,0.967,0.03265,0.0004323,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002311.jpeg,0,0,0.9946,0.005436,3.13e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002314.jpeg,0,0,0.999,0.0009584,4.16e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002316.jpeg,0,0,1.0,8.17e-06,6e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002323.jpeg,0,0,0.9946,0.005108,0.0002197,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002324.jpeg,0,0,1.0,3e-07,1.1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002335.jpeg,0,1,0.000203,0.9995,0.0001217,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002338.jpeg,0,0,0.9985,0.001655,2.986e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002340.jpeg,0,0,1.0,5.1e-06,6e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002341.jpeg,0,0,1.0,8.76e-06,2.7e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002360.jpeg,0,0,0.973,0.02687,6.05e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002375.jpeg,0,0,1.0,0.0001726,3.73e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002376.jpeg,0,0,0.9976,0.00232,9.66e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002384.jpeg,0,0,1.0,9.3e-06,6.74e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002391.jpeg,0,0,1.0,5.4e-07,1e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002397.jpeg,0,0,0.998,0.0001575,0.001976,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002404.jpeg,0,0,1.0,7.62e-05,5.466e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002415.jpeg,0,0,0.998,0.001415,0.0003421,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002417.jpeg,0,0,1.0,2.93e-05,2.3e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002418.jpeg,0,0,0.9995,0.0002897,6.425e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002421.jpeg,0,0,1.0,1.276e-05,5.4e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002437.jpeg,0,0,1.0,2e-07,6e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002441.jpeg,0,0,0.9995,0.0005035,1.89e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002454.jpeg,0,0,0.994,0.005833,3.153e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002460.jpeg,0,0,1.0,1.67e-06,2.4e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002505.jpeg,0,0,1.0,4.23e-06,8.3e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002507.jpeg,0,0,1.0,3.34e-06,1.85e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002509.jpeg,0,0,0.9907,0.008896,0.000147,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002525.jpeg,0,0,1.0,3.78e-05,1.2e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002530.jpeg,0,0,1.0,6.85e-06,4.1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002532.jpeg,0,0,0.9995,0.0002397,4.834e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002542.jpeg,0,0,0.9814,0.0168,0.001819,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002544.jpeg,0,0,1.0,3.7e-06,6e-08,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002558.jpeg,0,0,0.9976,0.002268,6e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002560.jpeg,0,0,0.987,0.01336,3.29e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002566.jpeg,0,0,1.0,9.5e-07,2.5e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002571.jpeg,0,1,0.03256,0.9663,0.00124,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002572.jpeg,0,0,1.0,1e-05,8.3e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002575.jpeg,0,0,1.0,2.29e-05,3.93e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002576.jpeg,0,0,1.0,2.4e-07,1e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002583.jpeg,0,0,1.0,0.0001264,2.587e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002584.jpeg,0,0,0.9834,0.01532,0.001105,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002591.jpeg,0,0,0.9995,0.0002697,3.6e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002593.jpeg,0,0,0.9937,0.00617,0.0001785,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002597.jpeg,0,0,1.0,2.825e-05,5e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002603.jpeg,0,0,0.593,0.405,0.0021,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002615.jpeg,0,0,1.0,2.01e-05,3.16e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002620.jpeg,0,0,1.0,0.0002038,1.526e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002628.jpeg,0,0,1.0,9e-07,6.6e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002639.jpeg,0,0,1.0,2.7e-06,1.127e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002644.jpeg,0,0,0.9995,0.0002477,1.33e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002645.jpeg,0,0,1.0,1.7e-06,3.3e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002651.jpeg,0,0,1.0,5.347e-05,9.36e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002657.jpeg,0,0,0.991,0.00848,0.0001214,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002667.jpeg,0,0,0.9854,0.01251,0.002285,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002668.jpeg,0,0,0.998,0.001281,0.0004377,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002674.jpeg,0,0,1.0,1.913e-05,1.85e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002676.jpeg,0,0,1.0,1.603e-05,1.8e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002688.jpeg,0,0,1.0,7.9e-06,1.85e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002689.jpeg,0,0,1.0,0.0,6e-08,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002691.jpeg,0,0,1.0,0.0001121,6e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002708.jpeg,0,0,1.0,2.13e-05,3.564e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002709.jpeg,0,0,0.9995,0.000631,5.5e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002713.jpeg,0,0,0.999,0.001049,2.77e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002726.jpeg,0,0,1.0,8.017e-05,2.71e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002728.jpeg,0,0,1.0,1.496e-05,2.86e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002731.jpeg,0,0,1.0,0.0001856,1.85e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002743.jpeg,0,0,1.0,0.0002103,4.2e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002744.jpeg,0,0,1.0,4.9e-05,2.4e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002750.jpeg,0,0,1.0,2.396e-05,4.5e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002761.jpeg,0,0,1.0,3.86e-05,9.1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002773.jpeg,0,0,0.9976,0.0023,4.53e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002781.jpeg,0,0,1.0,2.7e-06,1.3e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002787.jpeg,0,0,1.0,1.97e-06,1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002788.jpeg,0,0,1.0,0.0001358,6.26e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002797.jpeg,0,1,0.001258,0.9985,0.000163,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002805.jpeg,0,0,1.0,6e-08,5.4e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002813.jpeg,0,0,1.0,1.85e-06,2.4e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002815.jpeg,0,0,1.0,0.0002042,1.127e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002822.jpeg,0,0,1.0,5.4e-07,1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002826.jpeg,0,0,1.0,3.7e-06,2.4e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002827.jpeg,0,0,1.0,7.355e-05,4e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002832.jpeg,0,0,0.9995,0.000299,1.3e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002837.jpeg,0,1,0.02365,0.976,0.000279,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002844.jpeg,0,0,1.0,2.26e-06,1.6e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002851.jpeg,0,0,0.9985,0.001214,7.3e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002854.jpeg,0,1,0.0862,0.913,0.0007687,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002860.jpeg,0,0,1.0,0.0001428,2.26e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002868.jpeg,0,0,1.0,1.425e-05,2.15e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002876.jpeg,0,1,0.3918,0.607,0.001557,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002877.jpeg,0,0,0.9946,0.005,0.0004225,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002878.jpeg,0,0,1.0,3.13e-05,1.67e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002879.jpeg,0,0,1.0,4.476e-05,7e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002884.jpeg,0,0,1.0,8.96e-05,1.55e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002885.jpeg,0,0,1.0,6.14e-06,1.8e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002894.jpeg,0,0,0.9995,0.000711,3.7e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002900.jpeg,0,0,1.0,1.54e-05,2.4e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002916.jpeg,0,0,0.993,0.006912,2.08e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002939.jpeg,0,0,1.0,2.646e-05,2.92e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002946.jpeg,0,0,1.0,1.04e-05,1.5e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002949.jpeg,0,0,1.0,1.43e-06,3e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002954.jpeg,0,0,1.0,7.3e-06,9.95e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002959.jpeg,0,0,1.0,7.6e-06,1.55e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002962.jpeg,0,0,1.0,6e-07,2e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002963.jpeg,0,0,1.0,9.4e-06,5e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002965.jpeg,0,1,0.426,0.5723,0.001554,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002967.jpeg,0,0,1.0,3.8e-06,2.3e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002975.jpeg,0,0,1.0,3e-07,2e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002983.jpeg,0,0,1.0,1.556e-05,4.4e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002984.jpeg,0,0,0.992,0.006756,0.001108,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002987.jpeg,0,0,1.0,5.454e-05,1.13e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG002991.jpeg,0,0,1.0,0.0001126,1.8e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003004.jpeg,0,0,1.0,8.3e-07,5.4e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003038.jpeg,0,0,1.0,7.2e-05,1.2e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003039.jpeg,0,0,0.999,0.0009236,1.85e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003043.jpeg,0,0,1.0,0.0,6e-08,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003046.jpeg,0,0,1.0,4.2e-06,1.13e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003050.jpeg,0,0,1.0,6.12e-05,3.6e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003059.jpeg,0,0,1.0,5.4e-07,1.13e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003066.jpeg,0,0,1.0,5.1e-06,2.56e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003070.jpeg,0,0,1.0,1.41e-05,3.16e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003090.jpeg,0,0,0.9497,0.04953,0.000815,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003092.jpeg,0,0,1.0,1.13e-06,7e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003093.jpeg,0,0,1.0,6.44e-06,3.6e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003102.jpeg,0,0,0.9995,0.000452,3.046e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003105.jpeg,0,0,1.0,5e-07,2e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003113.jpeg,0,1,0.1057,0.888,0.006283,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003119.jpeg,0,0,1.0,9.8e-06,2.1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003123.jpeg,0,0,1.0,6.6e-07,1e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003124.jpeg,0,0,1.0,8.96e-05,2.1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003127.jpeg,0,0,1.0,1.97e-05,1e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003128.jpeg,0,0,1.0,6.6e-07,2.6e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003139.jpeg,0,0,1.0,8.17e-06,1.264e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003152.jpeg,0,0,1.0,5.4e-07,4e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003187.jpeg,0,0,1.0,3.6e-07,3.6e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003189.jpeg,0,0,1.0,8.255e-05,4.3e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003192.jpeg,0,0,1.0,4.4e-06,1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003198.jpeg,0,0,1.0,1.97e-06,2.4e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003201.jpeg,0,0,1.0,5.66e-06,1.56e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003206.jpeg,0,0,0.9556,0.04434,9.74e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003215.jpeg,0,0,0.9995,0.000389,1.323e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003217.jpeg,0,1,0.0003898,0.9995,1.79e-05,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003230.jpeg,0,0,1.0,1.675e-05,2.3e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003231.jpeg,0,1,0.04608,0.9536,0.0001526,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003234.jpeg,0,0,1.0,6e-08,4.77e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003235.jpeg,0,0,1.0,1e-07,6.7e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003244.jpeg,0,0,0.9995,0.000291,2e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003250.jpeg,0,0,0.994,0.00483,0.001229,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003260.jpeg,0,1,0.000107,1.0,4.92e-05,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003266.jpeg,0,1,0.004486,0.9956,5.78e-05,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003272.jpeg,0,0,1.0,6e-08,2e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003273.jpeg,0,0,1.0,4.9e-06,7e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003274.jpeg,0,0,1.0,2.4e-06,1.2e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003288.jpeg,0,0,0.999,0.001086,5.263e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003299.jpeg,0,0,1.0,4.25e-05,3.16e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003309.jpeg,0,0,1.0,2.533e-05,1.11e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003312.jpeg,0,0,1.0,9.24e-06,6.6e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003314.jpeg,0,0,1.0,0.0001799,7.1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003316.jpeg,0,0,0.685,0.3145,0.0005364,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003323.jpeg,0,0,1.0,5.114e-05,1.1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003330.jpeg,0,0,1.0,7e-07,2.4e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003333.jpeg,0,0,0.6924,0.3071,0.000521,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003339.jpeg,0,0,1.0,0.0001885,1.353e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003343.jpeg,0,0,0.9995,0.0005255,0.0001777,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003353.jpeg,0,0,0.999,0.000791,9.1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003360.jpeg,0,0,1.0,4.73e-05,2e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003361.jpeg,0,0,0.999,0.001174,8.7e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003365.jpeg,0,0,1.0,6.4e-06,5.4e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003368.jpeg,0,0,0.9736,0.02611,9.75e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003386.jpeg,0,0,1.0,2.44e-06,1.85e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003389.jpeg,0,0,0.5615,0.4377,0.000501,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003398.jpeg,0,0,0.9985,0.00157,1.37e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003403.jpeg,0,0,0.994,0.006073,1.013e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003412.jpeg,0,1,0.3215,0.678,8.16e-05,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003413.jpeg,0,1,0.1059,0.8916,0.00252,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003439.jpeg,0,0,0.934,0.066,0.0001093,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003442.jpeg,0,1,0.009995,0.9897,1.615e-05,no_tumor,0,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003458.jpeg,0,0,1.0,3.225e-05,4.5e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003464.jpeg,0,0,0.8706,0.129,0.0002271,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003465.jpeg,0,0,0.9956,0.003967,0.0002234,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003468.jpeg,0,0,0.9976,0.001283,0.001248,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003471.jpeg,0,0,0.9995,0.000599,2.37e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003478.jpeg,0,0,0.9946,0.002281,0.002867,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003482.jpeg,0,0,0.995,0.00461,4.536e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003487.jpeg,0,0,0.9995,0.000277,8.7e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003492.jpeg,0,0,1.0,5.794e-05,1.1e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003496.jpeg,0,0,0.9995,0.0002813,7e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003497.jpeg,0,0,0.9995,0.0001132,0.000307,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003499.jpeg,0,0,0.9883,0.01184,6.18e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003502.jpeg,0,0,1.0,6.95e-05,8.3e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003518.jpeg,0,0,0.997,0.001046,0.001917,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003539.jpeg,0,0,0.9995,0.0004244,1.12e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003542.jpeg,0,0,1.0,2.813e-05,5.4e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003546.jpeg,0,0,1.0,0.0001237,5.4e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003547.jpeg,0,0,1.0,5.174e-05,3.4e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003557.jpeg,0,0,1.0,5.794e-05,9.5e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003558.jpeg,0,0,1.0,4.27e-05,6.6e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003567.jpeg,0,0,0.964,0.0327,0.003284,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003571.jpeg,0,0,0.9907,0.00934,3.785e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003576.jpeg,0,0,0.996,0.003902,2.104e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003579.jpeg,0,0,0.9927,0.007256,1.25e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003586.jpeg,0,0,0.686,0.3127,0.001101,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003593.jpeg,0,0,0.9756,0.02434,6.914e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003594.jpeg,0,0,0.9995,0.0006046,8.71e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003598.jpeg,0,0,0.5723,0.4272,0.0004,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003599.jpeg,0,0,0.9995,0.0004997,3.6e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003600.jpeg,0,0,1.0,1.9e-06,3.6e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003605.jpeg,0,0,0.9995,0.0005136,2.22e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003609.jpeg,0,0,0.999,0.0008593,4.2e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003613.jpeg,0,0,0.5327,0.4526,0.01489,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003621.jpeg,0,0,0.9917,0.00811,1.09e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003628.jpeg,0,0,1.0,9.5e-05,2.5e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003629.jpeg,0,0,0.9985,0.001283,2.563e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003640.jpeg,0,0,1.0,0.0001072,3.71e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003643.jpeg,0,0,1.0,0.00011146,5.36e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003647.jpeg,0,0,0.5957,0.403,0.001435,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003648.jpeg,0,0,0.998,0.001527,0.0003614,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003651.jpeg,0,0,1.0,0.00010866,1.2e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003652.jpeg,0,0,1.0,5.454e-05,2e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003656.jpeg,0,0,1.0,9.686e-05,1.2e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003671.jpeg,0,0,0.6235,0.3755,0.000869,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003674.jpeg,0,0,1.0,1.186e-05,2e-07,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003680.jpeg,0,0,0.9995,0.000656,2.72e-05,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003689.jpeg,0,0,0.996,0.001592,0.002195,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003693.jpeg,0,0,1.0,1.1e-06,1.9e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003706.jpeg,0,0,0.9985,0.001125,0.0001458,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003720.jpg,0,0,0.837,0.1624,0.000639,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003721.jpg,0,0,0.988,0.011986,0.0001029,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013
+IMG003739.jpg,0,0,1.0,5.907e-05,1.97e-06,no_tumor,1,efficientnet_v2_M,1,96,0,19,20251106_193013

@@ -1,0 +1,13 @@
+{
+  "mode": "full_dev_train_cal_test",
+  "cal_frac": 0.1,
+  "random_state": 42,
+  "class_counts_dev": {
+    "malignant": 278,
+    "benign": 1215,
+    "no_tumor": 1502
+  },
+  "n_train": 2695,
+  "n_cal": 300,
+  "n_test": 751
+}

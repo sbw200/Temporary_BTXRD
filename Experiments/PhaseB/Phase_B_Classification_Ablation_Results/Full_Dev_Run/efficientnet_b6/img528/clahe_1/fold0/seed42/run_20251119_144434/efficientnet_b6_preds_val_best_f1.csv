@@ -1,0 +1,301 @@
+image_id,y_true,y_pred,p_no_tumor,p_benign,p_malignant,tumor_name,correct,model_name,fold_id,seed,clahe,epoch,run_tag
+IMG003720.jpg,0,1,0.2932,0.7065,0.0001843,no_tumor,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002187.jpeg,0,0,0.998,0.001729,3.314e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003189.jpeg,0,0,0.615,0.3843,0.0003364,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002070.jpeg,0,1,0.03537,0.965,5.96e-06,no_tumor,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002246.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003076.jpeg,0,0,1.0,5e-07,8.3e-07,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000171.jpeg,2,2,3.6e-07,6.85e-06,1.0,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000943.jpeg,1,1,0.0,1.0,1.55e-06,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002361.jpeg,0,0,1.0,0.0001613,1.46e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001537.jpeg,1,1,0.000499,0.8135,0.1862,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001907.jpeg,0,0,1.0,1e-07,6e-08,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000386.jpeg,1,0,0.999,0.001003,5.4e-06,osteochondroma,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001239.jpeg,1,1,0.0,1.0,6e-08,synovial osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001603.jpeg,1,1,0.0,1.0,0.0001404,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002271.jpeg,0,0,0.998,2.146e-05,0.002163,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000106.jpeg,2,2,5e-07,3.93e-06,1.0,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001114.jpeg,1,1,0.0003285,0.993,0.006687,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001617.jpeg,2,2,0.0385,0.001972,0.9595,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000192.jpeg,2,1,9.06e-06,0.939,0.06085,osteosarcoma,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000101.jpeg,2,2,0.0001848,0.0002401,0.9995,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000815.jpeg,1,1,1.84e-05,0.999,0.001038,other bt,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003660.jpeg,0,0,0.996,0.001629,0.002243,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002303.jpeg,0,0,0.9766,0.02322,0.0003054,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002019.jpeg,0,0,1.0,2e-07,2.176e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000288.jpeg,1,0,1.0,0.0001588,8.2e-05,simple bone cyst,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000801.jpeg,1,1,0.011185,0.87,0.1189,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000639.jpeg,1,1,3.76e-05,1.0,2.63e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001535.jpeg,2,2,3.3e-05,0.00197,0.998,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002646.jpeg,0,0,0.609,0.391,0.0001683,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000761.jpeg,1,1,3.53e-05,1.0,2.676e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003283.jpeg,0,0,0.998,0.001477,0.000571,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001889.jpeg,0,0,1.0,1.85e-06,1.43e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001823.jpeg,1,1,0.1412,0.856,0.002827,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001326.jpeg,1,1,3.34e-06,1.0,0.0001015,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002158.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002403.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002523.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003280.jpeg,0,0,0.9995,0.0002732,2.146e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002962.jpeg,0,0,1.0,6e-08,1.1e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003416.jpeg,0,0,0.7026,0.2952,0.002054,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000194.jpeg,2,2,1.526e-05,6.6e-05,1.0,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003445.jpeg,0,1,0.000171,1.0,5e-06,no_tumor,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002688.jpeg,0,0,1.0,0.0,2.4e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002777.jpeg,0,0,1.0,7e-07,6e-08,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002730.jpeg,0,0,1.0,0.0,2.253e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001189.jpeg,1,1,0.001629,0.998,0.0003831,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001473.jpeg,1,0,0.986,0.01112,0.003096,simple bone cyst,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002465.jpeg,0,0,1.0,0.0,6e-08,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001411.jpeg,1,1,0.005096,0.548,0.4468,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000246.jpeg,1,0,1.0,3.6e-07,8e-07,synovial osteochondroma,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000968.jpeg,1,1,6e-08,1.0,1.85e-06,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001538.jpeg,1,1,0.0008426,0.999,0.000326,giant cell tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003697.jpeg,0,0,1.0,0.0,3.04e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000274.jpeg,1,1,0.0492,0.948,0.002743,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001852.jpeg,1,1,6e-08,1.0,4.7e-06,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003351.jpeg,0,0,1.0,6.26e-06,9.245e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003072.jpeg,0,0,0.9985,0.001378,8.37e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002828.jpeg,0,0,0.9653,0.03467,5.94e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002310.jpeg,0,0,1.0,6e-08,6e-08,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001827.jpeg,2,1,0.2585,0.411,0.3306,other mt,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002789.jpeg,0,0,0.9917,0.00841,8.7e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000694.jpeg,1,1,0.002186,0.9976,0.0001091,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002997.jpeg,0,0,0.977,0.02274,0.0001307,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001120.jpeg,1,1,0.001471,0.9985,5.18e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001101.jpeg,1,1,1.806e-05,1.0,1.35e-05,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001993.jpeg,0,0,0.998,0.0003495,0.001536,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003448.jpeg,0,0,1.0,4.3e-06,6e-08,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002369.jpeg,0,0,0.9995,0.0004194,1.46e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003489.jpeg,0,1,0.000386,0.9995,1.514e-05,no_tumor,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002971.jpeg,0,0,1.0,3e-07,5.7e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000809.jpeg,1,1,0.0,1.0,1.7e-06,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003486.jpeg,0,0,0.994,0.00551,0.0003114,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003532.jpeg,0,0,0.9985,0.001308,3.475e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003157.jpeg,0,0,0.9927,0.005936,0.00151,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000355.jpeg,1,1,2e-07,1.0,2.5e-06,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003258.jpeg,0,0,1.0,1.33e-05,1.585e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002102.jpeg,0,0,1.0,0.0001926,2.897e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000660.jpeg,1,1,0.0003054,0.9995,7.254e-05,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000341.jpeg,1,1,0.0003889,0.9995,3.69e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001836.jpeg,1,1,6e-08,1.0,4.23e-06,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000977.jpeg,1,1,0.0004256,0.9995,0.0001059,other bt,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003742.jpg,0,0,0.918,0.0814,0.0004227,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001155.jpeg,1,1,0.0001023,1.0,5.4e-06,other bt,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002593.jpeg,0,0,1.0,2.7e-06,2.575e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002352.jpeg,0,0,1.0,6e-07,9.16e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001840.jpeg,1,1,9.5e-07,1.0,8.17e-06,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003070.jpeg,0,0,1.0,2.545e-05,2.4e-07,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001796.jpeg,1,1,0.0,1.0,0.0,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001405.jpeg,1,1,4.7e-06,1.0,2.4e-07,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003692.jpeg,0,0,0.9985,0.0006223,0.0006185,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002125.jpeg,0,0,0.9644,0.000321,0.03555,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002124.jpeg,0,0,0.9985,0.001142,0.0004168,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000215.jpeg,2,2,3e-07,5.19e-05,1.0,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001086.jpeg,1,1,6e-07,1.0,2.74e-06,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000774.jpeg,1,1,0.2915,0.7065,0.001832,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003180.jpeg,0,0,1.0,2.23e-05,3e-07,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000318.jpeg,1,1,0.000167,1.0,3.16e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000661.jpeg,1,1,0.0,1.0,0.0,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003223.jpeg,0,0,0.9673,0.001302,0.0312,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002748.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002503.jpeg,0,0,1.0,1.94e-05,7.385e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001265.jpeg,1,1,3.5e-06,1.0,5.597e-05,other bt,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003318.jpeg,0,1,0.001478,0.9985,1.91e-05,no_tumor,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000687.jpeg,1,1,0.10175,0.898,0.0002742,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002208.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001793.jpeg,1,1,1e-07,1.0,2.7e-06,giant cell tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002883.jpeg,0,0,1.0,1e-07,1e-07,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002689.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002867.jpeg,0,0,0.9976,0.001366,0.00127,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003172.jpeg,0,0,0.997,0.002747,0.0002704,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001951.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000143.jpeg,2,2,2.86e-06,0.00213,0.998,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000450.jpeg,1,1,0.008995,0.9907,0.00011533,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001881.jpeg,0,1,0.01117,0.989,5.31e-05,no_tumor,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000107.jpeg,2,2,2.223e-05,5.764e-05,1.0,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001512.jpeg,1,0,0.985,0.01036,0.004875,giant cell tumor,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002376.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002946.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000826.jpeg,1,1,0.03032,0.9546,0.01522,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002100.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002847.jpeg,0,0,0.9917,0.00663,0.001503,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002140.jpeg,0,0,0.9985,0.001302,3.13e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002809.jpeg,0,0,0.9995,0.000527,3.46e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002882.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000172.jpeg,2,2,0.00011414,0.005474,0.9946,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002802.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000021.jpeg,2,2,4.625e-05,0.0543,0.946,other mt,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000770.jpeg,1,1,0.05316,0.947,0.0001366,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000746.jpeg,1,1,0.0001881,1.0,1.323e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000285.jpeg,1,1,0.0,1.0,1.7e-06,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000186.jpeg,2,2,1e-07,0.0001298,1.0,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003093.jpeg,0,0,1.0,5.4e-07,8e-07,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000258.jpeg,1,1,0.003368,0.9966,4.4e-06,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002894.jpeg,0,0,0.99,0.006214,0.003408,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001771.jpeg,1,1,1.204e-05,0.9995,0.0004034,other bt,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001216.jpeg,1,1,1.067e-05,0.725,0.2751,synovial osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000337.jpeg,1,0,1.0,3.356e-05,1.276e-05,osteochondroma,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000649.jpeg,1,1,0.0011215,0.999,5.75e-05,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000957.jpeg,1,1,0.0,1.0,0.0,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003149.jpeg,0,0,1.0,2.7e-06,0.000103,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000500.jpeg,1,1,0.2106,0.789,0.0002165,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001797.jpeg,1,1,1.14e-05,1.0,6.6e-07,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001988.jpeg,0,0,1.0,0.0,6e-08,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002832.jpeg,0,0,0.999,0.000824,1.28e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001350.jpeg,2,2,5.4e-07,0.0002952,0.9995,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001036.jpeg,1,1,0.0,1.0,0.0,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003288.jpeg,0,0,0.999,0.000656,0.0004153,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003610.jpeg,0,0,0.8896,0.11035,5.51e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002848.jpeg,0,0,0.999,0.000735,0.0001084,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001802.jpeg,1,0,0.9585,0.03198,0.00947,simple bone cyst,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000265.jpeg,1,1,0.0,1.0,0.0,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002034.jpeg,0,0,0.9976,0.002327,7.12e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000896.jpeg,1,1,0.0005317,0.9995,3.04e-06,other bt,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001563.jpeg,1,1,6e-08,1.0,1.93e-05,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002173.jpeg,0,0,1.0,0.0,1e-07,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000699.jpeg,1,1,0.07043,0.929,0.0001643,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002076.jpeg,0,0,1.0,0.0,1e-07,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002684.jpeg,0,0,1.0,1.675e-05,3.5e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002521.jpeg,0,0,1.0,8.7e-06,6.6e-07,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000609.jpeg,1,1,7.045e-05,1.0,0.0001479,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003236.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003118.jpeg,0,0,1.0,1.44e-05,6.68e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002028.jpeg,0,0,0.979,0.02083,1.85e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000516.jpeg,1,0,0.8096,0.003536,0.1868,other bt,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000653.jpeg,1,1,0.4287,0.5664,0.004803,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001804.jpeg,1,1,0.000374,0.9995,8.3e-06,giant cell tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003388.jpeg,0,1,0.00161,0.998,0.00010705,no_tumor,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000200.jpeg,2,2,4e-07,1.127e-05,1.0,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003571.jpeg,0,0,1.0,8.4e-06,1.67e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003160.jpeg,0,0,1.0,6.2e-06,3.57e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001664.jpeg,1,1,2e-07,1.0,5.4e-07,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002870.jpeg,0,0,1.0,9.6e-06,6.6e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002587.jpeg,0,0,1.0,0.0,2.5e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002448.jpeg,0,0,0.996,0.003986,4.93e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000088.jpeg,2,2,6.6e-07,2.71e-05,1.0,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001777.jpeg,1,1,4e-07,1.0,1.19e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001165.jpeg,1,1,0.0,1.0,0.0,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001275.jpeg,1,1,1e-07,1.0,8.3e-07,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000586.jpeg,1,1,0.25,0.7495,0.0002599,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001417.jpeg,1,1,0.3213,0.678,0.000274,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001358.jpeg,1,1,2.56e-06,1.0,3.314e-05,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002533.jpeg,0,0,1.0,6e-08,3.2e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000153.jpeg,2,2,2.56e-06,5.305e-05,1.0,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000892.jpeg,1,1,0.0,1.0,0.0,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001136.jpeg,1,1,1.26e-05,1.0,9.4e-06,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000007.jpeg,2,2,7.06e-05,4.01e-05,1.0,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002851.jpeg,0,0,0.9966,0.003407,1.67e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000958.jpeg,1,1,1.55e-06,1.0,2.68e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000089.jpeg,2,2,5.4e-07,2.855e-05,1.0,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002364.jpeg,0,0,0.964,0.036,0.0002023,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003589.jpeg,0,0,1.0,2.074e-05,1.24e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001643.jpeg,1,1,0.0,1.0,0.0,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001343.jpeg,1,1,7.75e-06,0.9995,0.0002584,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003289.jpeg,0,0,1.0,7.14e-05,8.05e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001890.jpeg,0,0,1.0,2e-07,2e-07,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003629.jpeg,0,0,1.0,6e-08,3e-07,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002118.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002513.jpeg,0,0,0.993,0.006897,3.296e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003326.jpeg,0,0,1.0,8.8e-06,4.53e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002455.jpeg,0,0,1.0,4.05e-06,3e-07,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001488.jpeg,1,1,0.0,1.0,6.6e-07,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003145.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000956.jpeg,1,1,0.0,1.0,0.0,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002987.jpeg,0,0,1.0,4.834e-05,2.95e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001429.jpeg,1,1,8.3e-07,1.0,1.746e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000974.jpeg,1,1,3.51e-05,1.0,6.05e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001757.jpeg,1,0,0.9995,0.0005283,1.526e-05,other bt,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001613.jpeg,1,1,2e-07,1.0,8.2e-06,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002120.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000697.jpeg,1,1,0.0003662,0.9995,0.0001428,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001369.jpeg,1,1,0.2285,0.7705,0.001026,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000834.jpeg,1,1,1.43e-06,1.0,1.514e-05,other bt,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002839.jpeg,0,1,0.00766,0.9863,0.005833,no_tumor,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003247.jpeg,0,0,1.0,0.0001613,6.324e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002588.jpeg,0,0,1.0,0.00011235,1.854e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000719.jpeg,1,1,9.423e-05,1.0,1.6e-06,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001543.jpeg,1,1,7.87e-06,1.0,8.255e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001759.jpeg,1,1,0.03076,0.9414,0.02802,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002492.jpeg,0,0,1.0,6e-07,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000816.jpeg,1,1,2.1e-06,0.632,0.3684,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000158.jpeg,2,2,9e-07,0.0002005,1.0,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000475.jpeg,1,1,0.0,1.0,2e-07,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001882.jpeg,0,1,1.38e-05,1.0,5.07e-05,no_tumor,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002217.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002963.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001824.jpeg,1,1,7e-07,0.998,0.001905,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001979.jpeg,0,0,0.999,0.00077,5.78e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002380.jpeg,0,0,1.0,3e-07,0.0001014,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000622.jpeg,1,1,1.12e-05,1.0,1.94e-05,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000910.jpeg,1,1,0.0,1.0,3.12e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003627.jpeg,0,0,0.9976,0.001679,0.0006895,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002784.jpeg,0,0,0.991,5.984e-05,0.00882,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001434.jpeg,2,2,0.1534,0.00559,0.841,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001515.jpeg,1,1,6.57e-05,1.0,2.974e-05,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003715.jpeg,0,1,0.086,0.9116,0.002237,no_tumor,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001527.jpeg,1,1,0.0,1.0,0.0,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000594.jpeg,1,0,0.9204,0.0794,8.845e-05,osteofibroma,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003143.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000849.jpeg,1,1,0.0,1.0,0.0,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003576.jpeg,0,0,1.0,3.16e-05,2.056e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002911.jpeg,0,0,1.0,0.0001448,1.186e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002922.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000476.jpeg,1,1,0.0,1.0,4.1e-06,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001116.jpeg,1,1,0.01746,0.8467,0.1359,other bt,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002734.jpeg,0,0,0.9995,0.00017,0.0001602,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003150.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001121.jpeg,1,1,0.0,1.0,0.0,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003579.jpeg,0,0,0.999,0.0008016,2.664e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000284.jpeg,1,0,0.9927,0.007366,0.0001444,osteochondroma,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001393.jpeg,1,1,0.00579,0.994,0.0001764,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001656.jpeg,1,1,5.04e-05,1.0,5.877e-05,giant cell tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001625.jpeg,2,2,0.00401,0.03754,0.9585,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001315.jpeg,1,1,6.6e-07,1.0,2.2e-06,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003419.jpeg,0,0,0.9995,0.0005636,1.67e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002591.jpeg,0,0,0.999,0.000927,1.496e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003038.jpeg,0,0,1.0,3.6e-06,4.1e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001915.jpeg,0,0,0.9985,0.0002084,0.001231,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001193.jpeg,1,1,7e-07,1.0,1.1e-06,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003198.jpeg,0,0,0.9995,0.0002716,5.65e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001308.jpeg,1,1,1.115e-05,1.0,6.974e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002385.jpeg,0,0,1.0,2e-06,2.15e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000683.jpeg,1,1,9.5e-07,1.0,5e-07,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003216.jpeg,0,0,1.0,6.1e-06,3e-07,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000404.jpeg,1,1,0.0003195,0.9995,1.3e-06,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001373.jpeg,2,2,5.96e-06,7.2e-05,1.0,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003541.jpeg,0,0,0.867,0.1327,0.0003626,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002953.jpeg,0,0,1.0,0.0,0.0,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002752.jpeg,0,0,1.0,0.0,6e-08,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001481.jpeg,1,1,1.14e-05,1.0,1.85e-06,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001600.jpeg,2,1,3.2e-06,0.951,0.04868,other mt,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003232.jpeg,0,0,0.9995,0.0001885,0.0002959,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002354.jpeg,0,0,1.0,6.38e-05,3.47e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002942.jpeg,0,0,0.716,0.2795,0.00461,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001984.jpeg,0,0,1.0,5.4e-07,5.25e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000506.jpeg,1,1,0.001105,0.993,0.005745,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001083.jpeg,1,1,0.0,1.0,0.0,multiple osteochondromas,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003601.jpeg,0,0,1.0,2.4e-07,2.4e-07,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003316.jpeg,0,0,1.0,7.68e-05,8.4e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002476.jpeg,0,0,1.0,3.77e-05,3.34e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003346.jpeg,0,1,2e-06,1.0,1.276e-05,no_tumor,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002292.jpeg,0,0,0.9995,2.646e-05,0.000654,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000179.jpeg,2,2,3e-07,2.9e-06,1.0,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001384.jpeg,2,2,1.645e-05,7.2e-06,1.0,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001728.jpeg,1,1,1.3e-06,1.0,4e-07,giant cell tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003207.jpeg,0,0,1.0,5.84e-05,6.85e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001816.jpeg,1,1,0.00239,0.888,0.1092,giant cell tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG003462.jpeg,0,0,1.0,2.104e-05,1.67e-06,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000690.jpeg,1,1,0.2345,0.7637,0.001604,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001857.jpeg,1,1,9.817e-05,1.0,5.41e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000090.jpeg,2,2,4.53e-06,0.001316,0.9985,osteosarcoma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002631.jpeg,0,0,0.9897,0.01003,3.695e-05,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002370.jpeg,0,0,1.0,5e-07,4e-07,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002621.jpeg,0,0,1.0,6e-08,1e-07,no_tumor,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001469.jpeg,1,1,1.24e-05,1.0,1.53e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000440.jpeg,1,1,1.496e-05,1.0,3.8e-05,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001798.jpeg,1,1,5.6e-06,1.0,1.4e-06,other bt,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000237.jpeg,1,1,0.377,0.623,5.32e-05,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG002237.jpeg,0,2,0.1803,0.3438,0.476,no_tumor,0,efficientnet_b6,0,42,1,104,20251119_144434
+IMG000982.jpeg,1,1,6e-08,1.0,2.5e-06,osteochondroma,1,efficientnet_b6,0,42,1,104,20251119_144434
+IMG001641.jpeg,1,1,3.76e-06,1.0,1.85e-06,simple bone cyst,1,efficientnet_b6,0,42,1,104,20251119_144434

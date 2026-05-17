@@ -1,0 +1,3 @@
+model,metric,mean,ci95_halfwidth,report
+efficientnet_b6,val_acc,0.9131824234354194,0.011298546889715322,0.9132 ± 0.0113
+efficientnet_b6,val_macro_f1,0.8969573039115855,0.012334544747391374,0.8970 ± 0.0123

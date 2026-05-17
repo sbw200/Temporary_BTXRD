@@ -1,0 +1,5 @@
+model,image_size,metric,mean_delta,ci95_halfwidth,k_folds,report
+efficientnet_v2_M,480,macro_f1,-0.0024178952635728113,0.008550535483856146,5,-0.0024 ± 0.0086
+efficientnet_v2_M,480,malignant_recall,-0.021623376623376635,0.011402613341461428,5,-0.0216 ± 0.0114
+efficientnet_v2_M,480,acc,0.0036727879799666185,0.008414466532764302,5,+0.0037 ± 0.0084
+efficientnet_v2_M,480,auroc,,,0,NA

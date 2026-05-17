@@ -1,0 +1,5 @@
+model,image_size,metric,mean_delta,ci95_halfwidth,k_folds,report
+ConvNeXt_Large,224,macro_f1,-0.009249634023379616,0.017370124772706712,5,-0.0092 ± 0.0174
+ConvNeXt_Large,224,malignant_recall,-0.025324675324675285,0.06960636087724136,5,-0.0253 ± 0.0696
+ConvNeXt_Large,224,acc,-0.0003338898163605775,0.016149965992887354,5,-0.0003 ± 0.0161
+ConvNeXt_Large,224,auroc,,,0,NA

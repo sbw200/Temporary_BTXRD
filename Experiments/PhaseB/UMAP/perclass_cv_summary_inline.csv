@@ -1,0 +1,121 @@
+model,image_size,clahe,Class,metric,fold_mean,ci95_halfwidth,k_folds,report,model_pretty,label_pretty
+convnext_large,224,0,B-tumor,Accuracy,0.8834724540901503,0.013545380342308011,5,0.8835 ± 0.0135,ConvNeXt Large,ConvNeXt Large (224)
+convnext_large,224,0,B-tumor,F1,0.8540851741143447,0.014552166212959738,5,0.8541 ± 0.0146,ConvNeXt Large,ConvNeXt Large (224)
+convnext_large,224,0,B-tumor,Precision,0.8707254534465442,0.05141706600213347,5,0.8707 ± 0.0514,ConvNeXt Large,ConvNeXt Large (224)
+convnext_large,224,0,B-tumor,Recall,0.8403292181069959,0.04265934711694952,5,0.8403 ± 0.0427,ConvNeXt Large,ConvNeXt Large (224)
+convnext_large,224,0,M-tumor,Accuracy,0.9766277128547578,0.007029528350571357,5,0.9766 ± 0.0070,ConvNeXt Large,ConvNeXt Large (224)
+convnext_large,224,0,M-tumor,F1,0.8687382193558545,0.04462095473529504,5,0.8687 ± 0.0446,ConvNeXt Large,ConvNeXt Large (224)
+convnext_large,224,0,M-tumor,Precision,0.9002887382844211,0.013698134067877565,5,0.9003 ± 0.0137,ConvNeXt Large,ConvNeXt Large (224)
+convnext_large,224,0,M-tumor,Recall,0.8418181818181818,0.08754652039440602,5,0.8418 ± 0.0875,ConvNeXt Large,ConvNeXt Large (224)
+convnext_large,224,0,Normal,Accuracy,0.8981636060100167,0.011353712531857352,5,0.8982 ± 0.0114,ConvNeXt Large,ConvNeXt Large (224)
+convnext_large,224,0,Normal,F1,0.9002563201282371,0.012276280136199302,5,0.9003 ± 0.0123,ConvNeXt Large,ConvNeXt Large (224)
+convnext_large,224,0,Normal,Precision,0.8845674122834467,0.023655484578624875,5,0.8846 ± 0.0237,ConvNeXt Large,ConvNeXt Large (224)
+convnext_large,224,0,Normal,Recall,0.9174440753045404,0.037034548219322505,5,0.9174 ± 0.0370,ConvNeXt Large,ConvNeXt Large (224)
+convnext_large,224,1,B-tumor,Accuracy,0.8854757929883139,0.015827471639871415,5,0.8855 ± 0.0158,ConvNeXt Large,"ConvNeXt Large (224, CLAHE)"
+convnext_large,224,1,B-tumor,F1,0.8539264265531312,0.0161231617580907,5,0.8539 ± 0.0161,ConvNeXt Large,"ConvNeXt Large (224, CLAHE)"
+convnext_large,224,1,B-tumor,Precision,0.8894264033981969,0.063944508496803,5,0.8894 ± 0.0639,ConvNeXt Large,"ConvNeXt Large (224, CLAHE)"
+convnext_large,224,1,B-tumor,Recall,0.8246913580246913,0.053664312711449114,5,0.8247 ± 0.0537,ConvNeXt Large,"ConvNeXt Large (224, CLAHE)"
+convnext_large,224,1,M-tumor,Accuracy,0.9706176961602673,0.0042984461901989235,5,0.9706 ± 0.0043,ConvNeXt Large,"ConvNeXt Large (224, CLAHE)"
+convnext_large,224,1,M-tumor,F1,0.8366509398192565,0.033015676196599064,5,0.8367 ± 0.0330,ConvNeXt Large,"ConvNeXt Large (224, CLAHE)"
+convnext_large,224,1,M-tumor,Precision,0.8631597712460246,0.043902502833736756,5,0.8632 ± 0.0439,ConvNeXt Large,"ConvNeXt Large (224, CLAHE)"
+convnext_large,224,1,M-tumor,Recall,0.8164935064935065,0.0880583146498376,5,0.8165 ± 0.0881,ConvNeXt Large,"ConvNeXt Large (224, CLAHE)"
+convnext_large,224,1,Normal,Accuracy,0.9015025041736227,0.01106623010980945,5,0.9015 ± 0.0111,ConvNeXt Large,"ConvNeXt Large (224, CLAHE)"
+convnext_large,224,1,Normal,F1,0.9047534451559096,0.01220570541101107,5,0.9048 ± 0.0122,ConvNeXt Large,"ConvNeXt Large (224, CLAHE)"
+convnext_large,224,1,Normal,Precision,0.8784403538039747,0.028371972204614515,5,0.8784 ± 0.0284,ConvNeXt Large,"ConvNeXt Large (224, CLAHE)"
+convnext_large,224,1,Normal,Recall,0.9340930232558138,0.04343658005649187,5,0.9341 ± 0.0434,ConvNeXt Large,"ConvNeXt Large (224, CLAHE)"
+efficientnet_b6,528,0,B-tumor,Accuracy,0.8948247078464107,0.006043474994229858,5,0.8948 ± 0.0060,EfficientNet-B6,EfficientNet-B6 (528)
+efficientnet_b6,528,0,B-tumor,F1,0.8661360481828124,0.008601715441928226,5,0.8661 ± 0.0086,EfficientNet-B6,EfficientNet-B6 (528)
+efficientnet_b6,528,0,B-tumor,Precision,0.895908066923328,0.016485155969429566,5,0.8959 ± 0.0165,EfficientNet-B6,EfficientNet-B6 (528)
+efficientnet_b6,528,0,B-tumor,Recall,0.8392318244170097,0.022122494815670968,5,0.8392 ± 0.0221,EfficientNet-B6,EfficientNet-B6 (528)
+efficientnet_b6,528,0,M-tumor,Accuracy,0.9721758486366167,0.0036234507172243635,5,0.9722 ± 0.0036,EfficientNet-B6,EfficientNet-B6 (528)
+efficientnet_b6,528,0,M-tumor,F1,0.8481953441973499,0.017881200264111552,5,0.8482 ± 0.0179,EfficientNet-B6,EfficientNet-B6 (528)
+efficientnet_b6,528,0,M-tumor,Precision,0.8626947536365615,0.03606422615624727,5,0.8627 ± 0.0361,EfficientNet-B6,EfficientNet-B6 (528)
+efficientnet_b6,528,0,M-tumor,Recall,0.8357359307359309,0.02179273025763584,5,0.8357 ± 0.0218,EfficientNet-B6,EfficientNet-B6 (528)
+efficientnet_b6,528,0,Normal,Accuracy,0.9079577072899276,0.003708106985239157,5,0.9080 ± 0.0037,EfficientNet-B6,EfficientNet-B6 (528)
+efficientnet_b6,528,0,Normal,F1,0.9106733036061534,0.004542436013272755,5,0.9107 ± 0.0045,EfficientNet-B6,EfficientNet-B6 (528)
+efficientnet_b6,528,0,Normal,Precision,0.8871296640425133,0.010606249592810202,5,0.8871 ± 0.0106,EfficientNet-B6,EfficientNet-B6 (528)
+efficientnet_b6,528,0,Normal,Recall,0.9360738279808049,0.01766718567100456,5,0.9361 ± 0.0177,EfficientNet-B6,EfficientNet-B6 (528)
+efficientnet_b6,528,1,B-tumor,Accuracy,0.9018363939899834,0.008328922462343069,5,0.9018 ± 0.0083,EfficientNet-B6,"EfficientNet-B6 (528, CLAHE)"
+efficientnet_b6,528,1,B-tumor,F1,0.8754718010644735,0.010985475842940184,5,0.8755 ± 0.0110,EfficientNet-B6,"EfficientNet-B6 (528, CLAHE)"
+efficientnet_b6,528,1,B-tumor,Precision,0.9019670586104486,0.030719072569530104,5,0.9020 ± 0.0307,EfficientNet-B6,"EfficientNet-B6 (528, CLAHE)"
+efficientnet_b6,528,1,B-tumor,Recall,0.8521262002743486,0.033709580384808424,5,0.8521 ± 0.0337,EfficientNet-B6,"EfficientNet-B6 (528, CLAHE)"
+efficientnet_b6,528,1,M-tumor,Accuracy,0.976850306065665,0.0035096666175991054,5,0.9769 ± 0.0035,EfficientNet-B6,"EfficientNet-B6 (528, CLAHE)"
+efficientnet_b6,528,1,M-tumor,F1,0.8729504082548903,0.01928298647920479,5,0.8730 ± 0.0193,EfficientNet-B6,"EfficientNet-B6 (528, CLAHE)"
+efficientnet_b6,528,1,M-tumor,Precision,0.8933223498208885,0.03867680405783791,5,0.8933 ± 0.0387,EfficientNet-B6,"EfficientNet-B6 (528, CLAHE)"
+efficientnet_b6,528,1,M-tumor,Recall,0.8562121212121212,0.042504277049227435,5,0.8562 ± 0.0425,EfficientNet-B6,"EfficientNet-B6 (528, CLAHE)"
+efficientnet_b6,528,1,Normal,Accuracy,0.9149693934335004,0.004721874632262701,5,0.9150 ± 0.0047,EfficientNet-B6,"EfficientNet-B6 (528, CLAHE)"
+efficientnet_b6,528,1,Normal,F1,0.9173344068262548,0.004623557633043784,5,0.9173 ± 0.0046,EfficientNet-B6,"EfficientNet-B6 (528, CLAHE)"
+efficientnet_b6,528,1,Normal,Precision,0.8958207319107985,0.017725642672444697,5,0.8958 ± 0.0177,EfficientNet-B6,"EfficientNet-B6 (528, CLAHE)"
+efficientnet_b6,528,1,Normal,Recall,0.9405219638242894,0.02103648648285028,5,0.9405 ± 0.0210,EfficientNet-B6,"EfficientNet-B6 (528, CLAHE)"
+efficientnet_b7,608,0,B-tumor,Accuracy,0.8983861992209239,0.015639331664177303,5,0.8984 ± 0.0156,EfficientNet-B7,EfficientNet-B7 (608)
+efficientnet_b7,608,0,B-tumor,F1,0.8716469607820028,0.022499623031443705,5,0.8716 ± 0.0225,EfficientNet-B7,EfficientNet-B7 (608)
+efficientnet_b7,608,0,B-tumor,Precision,0.8937691554938063,0.016061189166278078,5,0.8938 ± 0.0161,EfficientNet-B7,EfficientNet-B7 (608)
+efficientnet_b7,608,0,B-tumor,Recall,0.8529492455418382,0.04274087484945288,5,0.8529 ± 0.0427,EfficientNet-B7,EfficientNet-B7 (608)
+efficientnet_b7,608,0,M-tumor,Accuracy,0.9769616026711185,0.003708106985239157,5,0.9770 ± 0.0037,EfficientNet-B7,EfficientNet-B7 (608)
+efficientnet_b7,608,0,M-tumor,F1,0.8721425787618411,0.026314605339289976,5,0.8721 ± 0.0263,EfficientNet-B7,EfficientNet-B7 (608)
+efficientnet_b7,608,0,M-tumor,Precision,0.8988233849794218,0.03901416749460218,5,0.8988 ± 0.0390,EfficientNet-B7,EfficientNet-B7 (608)
+efficientnet_b7,608,0,M-tumor,Recall,0.8526406926406928,0.07580188781455466,5,0.8526 ± 0.0758,EfficientNet-B7,EfficientNet-B7 (608)
+efficientnet_b7,608,0,Normal,Accuracy,0.9120756816917085,0.014344804936303301,5,0.9121 ± 0.0143,EfficientNet-B7,EfficientNet-B7 (608)
+efficientnet_b7,608,0,Normal,F1,0.9142170670608107,0.013430955641481779,5,0.9142 ± 0.0134,EfficientNet-B7,EfficientNet-B7 (608)
+efficientnet_b7,608,0,Normal,Precision,0.8957418004531743,0.021342064502940516,5,0.8957 ± 0.0213,EfficientNet-B7,EfficientNet-B7 (608)
+efficientnet_b7,608,0,Normal,Recall,0.934296050203027,0.013983535480231124,5,0.9343 ± 0.0140,EfficientNet-B7,EfficientNet-B7 (608)
+efficientnet_b7,608,1,B-tumor,Accuracy,0.9032832498608793,0.006470767694467527,5,0.9033 ± 0.0065,EfficientNet-B7,"EfficientNet-B7 (608, CLAHE)"
+efficientnet_b7,608,1,B-tumor,F1,0.8767991249100197,0.007625105299304602,5,0.8768 ± 0.0076,EfficientNet-B7,"EfficientNet-B7 (608, CLAHE)"
+efficientnet_b7,608,1,B-tumor,Precision,0.9077616802872672,0.02436187752722163,5,0.9078 ± 0.0244,EfficientNet-B7,"EfficientNet-B7 (608, CLAHE)"
+efficientnet_b7,608,1,B-tumor,Recall,0.8488340192043896,0.021321171276653117,5,0.8488 ± 0.0213,EfficientNet-B7,"EfficientNet-B7 (608, CLAHE)"
+efficientnet_b7,608,1,M-tumor,Accuracy,0.9759599332220367,0.002865630793465801,5,0.9760 ± 0.0029,EfficientNet-B7,"EfficientNet-B7 (608, CLAHE)"
+efficientnet_b7,608,1,M-tumor,F1,0.8665807535520086,0.01841964852607947,5,0.8666 ± 0.0184,EfficientNet-B7,"EfficientNet-B7 (608, CLAHE)"
+efficientnet_b7,608,1,M-tumor,Precision,0.8949958197053232,0.04215983921040489,5,0.8950 ± 0.0422,EfficientNet-B7,"EfficientNet-B7 (608, CLAHE)"
+efficientnet_b7,608,1,M-tumor,Recall,0.8440476190476189,0.057932096101237396,5,0.8440 ± 0.0579,EfficientNet-B7,"EfficientNet-B7 (608, CLAHE)"
+efficientnet_b7,608,1,Normal,Accuracy,0.9164162493043962,0.005293891822843122,5,0.9164 ± 0.0053,EfficientNet-B7,"EfficientNet-B7 (608, CLAHE)"
+efficientnet_b7,608,1,Normal,F1,0.919147860877634,0.005556336130187023,5,0.9191 ± 0.0056,EfficientNet-B7,"EfficientNet-B7 (608, CLAHE)"
+efficientnet_b7,608,1,Normal,Precision,0.892880897478275,0.012450638153530535,5,0.8929 ± 0.0125,EfficientNet-B7,"EfficientNet-B7 (608, CLAHE)"
+efficientnet_b7,608,1,Normal,Recall,0.9474093761535622,0.017671432015070154,5,0.9474 ± 0.0177,EfficientNet-B7,"EfficientNet-B7 (608, CLAHE)"
+efficientnet_v2_m,480,0,B-tumor,Accuracy,0.8962715637173065,0.004851538381839049,5,0.8963 ± 0.0049,EfficientNetV2-M,EfficientNetV2-M (480)
+efficientnet_v2_m,480,0,B-tumor,F1,0.869096958151855,0.008929738351279415,5,0.8691 ± 0.0089,EfficientNetV2-M,EfficientNetV2-M (480)
+efficientnet_v2_m,480,0,B-tumor,Precision,0.8917239787100059,0.015193133545113646,5,0.8917 ± 0.0152,EfficientNetV2-M,EfficientNetV2-M (480)
+efficientnet_v2_m,480,0,B-tumor,Recall,0.8488340192043895,0.02946166963544139,5,0.8488 ± 0.0295,EfficientNetV2-M,EfficientNetV2-M (480)
+efficientnet_v2_m,480,0,M-tumor,Accuracy,0.9781858653311073,0.002603755402715513,5,0.9782 ± 0.0026,EfficientNetV2-M,EfficientNetV2-M (480)
+efficientnet_v2_m,480,0,M-tumor,F1,0.8791983344204318,0.013743862685279495,5,0.8792 ± 0.0137,EfficientNetV2-M,EfficientNetV2-M (480)
+efficientnet_v2_m,480,0,M-tumor,Precision,0.9073942004493004,0.040502306159097445,5,0.9074 ± 0.0405,EfficientNetV2-M,EfficientNetV2-M (480)
+efficientnet_v2_m,480,0,M-tumor,Recall,0.854978354978355,0.04389914314518928,5,0.8550 ± 0.0439,EfficientNetV2-M,EfficientNetV2-M (480)
+efficientnet_v2_m,480,0,Normal,Accuracy,0.9082915971062882,0.00611025575073143,5,0.9083 ± 0.0061,EfficientNetV2-M,EfficientNetV2-M (480)
+efficientnet_v2_m,480,0,Normal,F1,0.91061896721952,0.004097320888080569,5,0.9106 ± 0.0041,EfficientNetV2-M,EfficientNetV2-M (480)
+efficientnet_v2_m,480,0,Normal,Precision,0.8907327228262186,0.026126711606515585,5,0.8907 ± 0.0261,EfficientNetV2-M,EfficientNetV2-M (480)
+efficientnet_v2_m,480,0,Normal,Recall,0.932527870062754,0.02290562714096167,5,0.9325 ± 0.0229,EfficientNetV2-M,EfficientNetV2-M (480)
+efficientnet_v2_m,480,1,B-tumor,Accuracy,0.9013912075681694,0.012527253445509201,5,0.9014 ± 0.0125,EfficientNetV2-M,"EfficientNetV2-M (480, CLAHE)"
+efficientnet_v2_m,480,1,B-tumor,F1,0.8746099818771071,0.016904030387252078,5,0.8746 ± 0.0169,EfficientNetV2-M,"EfficientNetV2-M (480, CLAHE)"
+efficientnet_v2_m,480,1,B-tumor,Precision,0.903553315253131,0.021680801397110594,5,0.9036 ± 0.0217,EfficientNetV2-M,"EfficientNetV2-M (480, CLAHE)"
+efficientnet_v2_m,480,1,B-tumor,Recall,0.8482853223593965,0.02897015224489785,5,0.8483 ± 0.0290,EfficientNetV2-M,"EfficientNetV2-M (480, CLAHE)"
+efficientnet_v2_m,480,1,M-tumor,Accuracy,0.9749582637729549,0.0033850230690966043,5,0.9750 ± 0.0034,EfficientNetV2-M,"EfficientNetV2-M (480, CLAHE)"
+efficientnet_v2_m,480,1,M-tumor,F1,0.8605401605103407,0.019889762756661877,5,0.8605 ± 0.0199,EfficientNetV2-M,"EfficientNetV2-M (480, CLAHE)"
+efficientnet_v2_m,480,1,M-tumor,Precision,0.8926263416596552,0.03951583692617511,5,0.8926 ± 0.0395,EfficientNetV2-M,"EfficientNetV2-M (480, CLAHE)"
+efficientnet_v2_m,480,1,M-tumor,Recall,0.8333549783549783,0.045286535021160534,5,0.8334 ± 0.0453,EfficientNetV2-M,"EfficientNetV2-M (480, CLAHE)"
+efficientnet_v2_m,480,1,Normal,Accuracy,0.9137451307735114,0.007029528350571357,5,0.9137 ± 0.0070,EfficientNetV2-M,"EfficientNetV2-M (480, CLAHE)"
+efficientnet_v2_m,480,1,Normal,F1,0.9165104316136405,0.006419268668162559,5,0.9165 ± 0.0064,EfficientNetV2-M,"EfficientNetV2-M (480, CLAHE)"
+efficientnet_v2_m,480,1,Normal,Precision,0.890589566369537,0.013015072664941396,5,0.8906 ± 0.0130,EfficientNetV2-M,"EfficientNetV2-M (480, CLAHE)"
+efficientnet_v2_m,480,1,Normal,Recall,0.9442960502030269,0.011183629363406555,5,0.9443 ± 0.0112,EfficientNetV2-M,"EfficientNetV2-M (480, CLAHE)"
+swin_v2_b,256,0,B-tumor,Accuracy,0.8631051752921536,0.01335369076650883,5,0.8631 ± 0.0134,Swin V2-B,Swin V2-B (256)
+swin_v2_b,256,0,B-tumor,F1,0.8286773446722938,0.015338024078016987,5,0.8287 ± 0.0153,Swin V2-B,Swin V2-B (256)
+swin_v2_b,256,0,B-tumor,Precision,0.8438319423985948,0.04647756737827524,5,0.8438 ± 0.0465,Swin V2-B,Swin V2-B (256)
+swin_v2_b,256,0,B-tumor,Recall,0.8164609053497942,0.04787900024423675,5,0.8165 ± 0.0479,Swin V2-B,Swin V2-B (256)
+swin_v2_b,256,0,M-tumor,Accuracy,0.9699499165275458,0.006389090932812813,5,0.9699 ± 0.0064,Swin V2-B,Swin V2-B (256)
+swin_v2_b,256,0,M-tumor,F1,0.8340460752226093,0.03199500285721901,5,0.8340 ± 0.0320,Swin V2-B,Swin V2-B (256)
+swin_v2_b,256,0,M-tumor,Precision,0.8602835971685062,0.06758456988086303,5,0.8603 ± 0.0676,Swin V2-B,Swin V2-B (256)
+swin_v2_b,256,0,M-tumor,Recall,0.813116883116883,0.06104081984511733,5,0.8131 ± 0.0610,Swin V2-B,Swin V2-B (256)
+swin_v2_b,256,0,Normal,Accuracy,0.8764607679465776,0.01087035215167309,5,0.8765 ± 0.0109,Swin V2-B,Swin V2-B (256)
+swin_v2_b,256,0,Normal,F1,0.8786677417883269,0.013290658371528097,5,0.8787 ± 0.0133,Swin V2-B,Swin V2-B (256)
+swin_v2_b,256,0,Normal,Precision,0.8656802545190025,0.02655781048217465,5,0.8657 ± 0.0266,Swin V2-B,Swin V2-B (256)
+swin_v2_b,256,0,Normal,Recall,0.8935038759689924,0.04540979063165407,5,0.8935 ± 0.0454,Swin V2-B,Swin V2-B (256)
+swin_v2_b,256,1,B-tumor,Accuracy,0.8661101836393991,0.01229839955253409,5,0.8661 ± 0.0123,Swin V2-B,"Swin V2-B (256, CLAHE)"
+swin_v2_b,256,1,B-tumor,F1,0.8281998965938092,0.01926369406596573,5,0.8282 ± 0.0193,Swin V2-B,"Swin V2-B (256, CLAHE)"
+swin_v2_b,256,1,B-tumor,Precision,0.8632273318106669,0.020075897866814962,5,0.8632 ± 0.0201,Swin V2-B,"Swin V2-B (256, CLAHE)"
+swin_v2_b,256,1,B-tumor,Recall,0.7967078189300411,0.03901504326042382,5,0.7967 ± 0.0390,Swin V2-B,"Swin V2-B (256, CLAHE)"
+swin_v2_b,256,1,M-tumor,Accuracy,0.9656093489148582,0.007269923189758054,5,0.9656 ± 0.0073,Swin V2-B,"Swin V2-B (256, CLAHE)"
+swin_v2_b,256,1,M-tumor,F1,0.8055957809893851,0.03723127239883528,5,0.8056 ± 0.0372,Swin V2-B,"Swin V2-B (256, CLAHE)"
+swin_v2_b,256,1,M-tumor,Precision,0.8529111672075971,0.07823227683971512,5,0.8529 ± 0.0782,Swin V2-B,"Swin V2-B (256, CLAHE)"
+swin_v2_b,256,1,M-tumor,Recall,0.7662337662337663,0.04712142982989176,5,0.7662 ± 0.0471,Swin V2-B,"Swin V2-B (256, CLAHE)"
+swin_v2_b,256,1,Normal,Accuracy,0.8824707846410684,0.010005878549409708,5,0.8825 ± 0.0100,Swin V2-B,"Swin V2-B (256, CLAHE)"
+swin_v2_b,256,1,Normal,F1,0.8873236383686743,0.009416653013929688,5,0.8873 ± 0.0094,Swin V2-B,"Swin V2-B (256, CLAHE)"
+swin_v2_b,256,1,Normal,Precision,0.8546871597797574,0.014542588567579062,5,0.8547 ± 0.0145,Swin V2-B,"Swin V2-B (256, CLAHE)"
+swin_v2_b,256,1,Normal,Recall,0.9227774086378737,0.018287442171514456,5,0.9228 ± 0.0183,Swin V2-B,"Swin V2-B (256, CLAHE)"

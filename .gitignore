@@ -1,69 +1,14 @@
-# Python envs
+# environments
 .venv/
 venv/
 env/
 Experiments/experiments/
 
-# Cache
+# caches
 __pycache__/
 *.pyc
-
-# Model / checkpoint files
-*.pt
-*.pth
-*.ckpt
-*.onnx
-*.h5
-*.pkl
-*.joblib
-
-# Data / archive / logs
-*.npy
-*.npz
-*.csv
-*.zip
-*.tar
-*.gz
-*.7z
-*.rar
-*.log
-
-# Secrets
-.env
-
-# Common checkpoint folders
-**/checkpoints/
-**/checkpoints_CLAHE/
-**/CAM/checkpoints/
-**/PhaseA/*_Results/
-**/PhaseB/*_Results/.ipynb_checkpoints/
-**/.ipynb_checkpoints/
-nohup.out
-**/checkpoints/
-**/checkpoints_CLAHE/
-**/outputs/
-**/outputs_smallpixel/
-*.pt
-*.pth
-*.ckpt
-*.onnx
-*.h5
-*.pkl
-*.joblib
-
 .ipynb_checkpoints/
 **/.ipynb_checkpoints/
-nohup.out
-
-# whole generated result trees
-CAM/outputs_smallpixel/
-Classification and Results/Results/
-Experiments/PhaseA/Phase_A_Classification_Results/
-Experiments/PhaseB/Phase_B_Classification_Ablation_Results/
-efficientnet_v2_l/
-
-# local env / packages
-Experiments/experiments/
 
 # model files
 *.pt
@@ -73,3 +18,17 @@ Experiments/experiments/
 *.h5
 *.pkl
 *.joblib
+
+# big generated outputs only
+CAM/outputs_smallpixel/
+**/outputs/
+**/outputs_smallpixel/
+
+# checkpoints folders only
+**/checkpoints/
+**/checkpoints_CLAHE/
+**/CAM/checkpoints/
+
+# secrets / noise
+.env
+nohup.out

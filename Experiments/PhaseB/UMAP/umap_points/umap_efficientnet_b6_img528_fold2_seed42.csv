@@ -1,0 +1,1503 @@
+sample_id,label_id,label_name,tumor_name,umap1,umap2,style,model_pretty,arch,image_size,fold,seed
+IMG000024,2,malignant,osteosarcoma,0.1713618,9.06264,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000030,2,malignant,other mt,9.313195,2.5059485,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000032,2,malignant,other mt,9.575035,2.8366337,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000033,2,malignant,osteosarcoma,0.08474325,8.460583,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000044,2,malignant,osteosarcoma,0.14310056,8.542375,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000045,2,malignant,osteosarcoma,-0.009837631,8.59181,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000049,2,malignant,osteosarcoma,0.27512905,8.672984,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000050,2,malignant,osteosarcoma,0.31059653,8.753918,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000052,2,malignant,osteosarcoma,0.3681804,8.7817,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000055,2,malignant,osteosarcoma,0.10113994,8.933835,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000057,2,malignant,osteosarcoma,0.07791682,8.858876,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000059,2,malignant,osteosarcoma,0.22028941,8.92152,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000064,2,malignant,osteosarcoma,0.098600045,8.514762,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000066,2,malignant,osteosarcoma,0.1816392,8.43229,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000071,2,malignant,osteosarcoma,0.20657018,8.418156,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000077,2,malignant,osteosarcoma,11.404411,-3.7531505,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000079,2,malignant,osteosarcoma,0.04806484,8.579406,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000082,2,malignant,osteosarcoma,0.13933548,8.697544,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000087,2,malignant,osteosarcoma,0.018069208,8.563361,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000102,2,malignant,osteosarcoma,0.10788203,8.8006315,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000108,2,malignant,osteosarcoma,0.40757167,8.979732,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000110,2,malignant,osteosarcoma,0.07116815,8.929163,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000114,2,malignant,osteosarcoma,0.32465437,8.844449,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000116,2,malignant,osteosarcoma,0.52722204,8.749507,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000124,2,malignant,osteosarcoma,0.035062738,8.644025,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000129,2,malignant,osteosarcoma,8.713738,-4.172441,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000156,2,malignant,osteosarcoma,0.07578981,8.545355,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000164,2,malignant,osteosarcoma,0.08327253,8.943262,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000169,2,malignant,osteosarcoma,0.20484209,8.477163,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000175,2,malignant,osteosarcoma,0.010943519,8.622234,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000176,2,malignant,osteosarcoma,0.025499213,8.734491,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000185,2,malignant,osteosarcoma,0.16972168,8.9313545,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000193,2,malignant,osteosarcoma,0.47864437,8.311863,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000197,2,malignant,osteosarcoma,0.17276207,8.545244,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000199,2,malignant,osteosarcoma,3.7286284,-6.7934995,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000209,2,malignant,osteosarcoma,0.10117853,8.759875,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000211,2,malignant,other mt,5.3945007,-5.6864076,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000219,2,malignant,osteosarcoma,0.05388507,8.506059,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000221,2,malignant,other mt,9.468575,-3.0825884,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000222,1,benign,synovial osteochondroma,8.231683,-4.494472,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000232,2,malignant,osteosarcoma,0.051813036,8.557464,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000234,1,benign,giant cell tumor,5.4142776,-5.858623,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000238,1,benign,other bt,6.704766,-5.1396046,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000240,1,benign,osteochondroma,5.553764,-5.686653,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000241,1,benign,osteochondroma,5.4274416,-5.8579106,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000244,1,benign,osteochondroma,11.778398,-5.140941,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000245,1,benign,simple bone cyst,5.8588257,-5.6979184,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000248,1,benign,giant cell tumor,0.11185372,8.663503,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000255,1,benign,osteochondroma,7.1752734,-4.7977214,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000260,1,benign,osteochondroma,6.318214,-5.2232957,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000262,1,benign,osteochondroma,10.934248,-3.982827,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000266,1,benign,osteochondroma,4.2543664,-6.6302905,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000271,1,benign,osteochondroma,7.8152156,-4.230537,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000276,1,benign,osteochondroma,4.391534,-6.7381864,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000278,1,benign,osteochondroma,9.696364,-4.5173125,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000287,1,benign,simple bone cyst,7.845396,-4.2568064,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000290,1,benign,giant cell tumor,10.596083,-4.7618012,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000297,1,benign,osteochondroma,5.2097917,-6.353419,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000298,1,benign,multiple osteochondromas,5.480493,-5.738643,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000299,1,benign,multiple osteochondromas,4.15306,-6.2313786,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000304,1,benign,osteochondroma,6.1827774,-5.636473,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000310,1,benign,osteochondroma,5.152968,-6.366799,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000313,1,benign,osteochondroma,6.281801,-5.4837074,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000317,1,benign,osteochondroma,5.9804115,-5.800236,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000323,1,benign,osteochondroma,9.462212,-3.31475,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000332,1,benign,giant cell tumor,5.596019,-6.041825,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000340,1,benign,osteochondroma,4.3959794,-6.2098174,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000343,1,benign,osteochondroma,7.02374,-5.0030546,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000351,1,benign,osteochondroma,5.1789255,-6.339794,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000353,1,benign,osteochondroma,5.2720118,-6.1906214,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000354,1,benign,osteochondroma,5.3402243,-5.946231,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000359,1,benign,osteochondroma,9.586923,-4.3284216,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000364,1,benign,osteochondroma,5.087106,-6.3995447,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000366,1,benign,osteochondroma,9.450952,-3.3024664,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000368,1,benign,osteochondroma,6.81947,-4.9855676,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000375,1,benign,multiple osteochondromas,5.3715973,-5.997123,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000378,1,benign,osteochondroma,5.300903,-6.286703,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000381,1,benign,osteochondroma,5.3578267,-6.1854424,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000383,1,benign,osteochondroma,9.606989,-3.3070302,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000411,1,benign,simple bone cyst,12.429552,-4.7556696,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000412,1,benign,osteofibroma,6.2055464,-5.315065,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000423,1,benign,osteochondroma,5.639737,-5.965249,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000426,1,benign,osteochondroma,4.3893504,-6.6743627,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000430,1,benign,osteochondroma,4.228245,-6.7152624,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000431,1,benign,osteochondroma,4.39534,-6.701357,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000433,1,benign,simple bone cyst,8.353657,-4.361756,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000436,1,benign,osteofibroma,6.2940454,-5.3250647,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000439,1,benign,osteochondroma,11.261362,-4.5392404,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000452,1,benign,multiple osteochondromas,6.900543,-4.9720087,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000459,1,benign,giant cell tumor,4.0201964,-6.272105,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000462,1,benign,osteochondroma,5.497559,-5.8602834,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000465,1,benign,giant cell tumor,4.895206,-6.1462603,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000478,1,benign,multiple osteochondromas,5.3369136,-5.885103,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000482,1,benign,osteochondroma,4.949353,-6.30647,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000483,1,benign,osteochondroma,4.700148,-6.095101,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000487,1,benign,osteochondroma,5.3259525,-5.874814,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000495,1,benign,osteochondroma,9.326237,-4.26248,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000498,1,benign,osteochondroma,8.291201,-4.3224497,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000507,1,benign,osteochondroma,9.503592,-4.017957,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000515,1,benign,other bt,4.728768,-6.0446754,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000523,1,benign,osteochondroma,9.540977,-3.306795,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000527,1,benign,osteofibroma,7.012105,-4.81521,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000528,1,benign,osteochondroma,9.417471,-3.3817034,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000529,1,benign,osteochondroma,9.394334,-3.6414201,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000530,1,benign,simple bone cyst,6.3221045,-5.408451,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000543,1,benign,osteofibroma,8.290529,-4.3241,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000553,1,benign,simple bone cyst,5.4412084,-5.8367147,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000555,1,benign,giant cell tumor,5.3472733,-5.8590794,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000559,1,benign,simple bone cyst,9.476,-4.2414017,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000568,1,benign,multiple osteochondromas,9.881547,-3.8965182,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000571,1,benign,multiple osteochondromas,7.3750167,-4.626804,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000574,1,benign,multiple osteochondromas,4.1092954,-6.4123755,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000579,1,benign,osteofibroma,6.103353,-5.526025,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000583,1,benign,osteofibroma,6.5281854,-5.18754,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000584,1,benign,osteofibroma,6.7003546,-5.1028275,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000585,1,benign,simple bone cyst,8.707259,-4.396131,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000590,1,benign,simple bone cyst,6.0862703,-5.716621,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000597,1,benign,osteochondroma,6.937285,-5.004173,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000600,1,benign,simple bone cyst,5.7948594,-5.8627915,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000606,1,benign,osteochondroma,6.80077,-5.105754,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000614,1,benign,osteofibroma,6.7219486,-5.085593,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000619,1,benign,osteochondroma,5.274667,-6.3032722,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000623,1,benign,simple bone cyst,6.914215,-5.05741,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000625,1,benign,simple bone cyst,7.449429,-4.801034,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000627,1,benign,osteochondroma,8.657125,-4.211538,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000629,1,benign,simple bone cyst,10.968517,-4.4430323,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000632,1,benign,osteochondroma,4.0925126,-6.64856,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000650,1,benign,synovial osteochondroma,7.9596353,-4.4333787,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000651,1,benign,synovial osteochondroma,7.9115915,-4.313662,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000652,1,benign,osteochondroma,9.027466,-4.0169287,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000655,1,benign,simple bone cyst,6.9964366,-4.8172383,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000662,1,benign,multiple osteochondromas,4.3406334,-6.40745,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000666,1,benign,multiple osteochondromas,0.37498227,8.348554,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000667,1,benign,multiple osteochondromas,6.074966,-5.665686,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000671,1,benign,multiple osteochondromas,6.573917,-5.210831,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000674,1,benign,simple bone cyst,6.5761113,-5.1750603,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000677,1,benign,simple bone cyst,5.408562,-6.208312,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000679,1,benign,osteochondroma,5.7095523,-5.965045,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000680,1,benign,simple bone cyst,11.956185,-4.7626185,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000681,1,benign,osteochondroma,4.8507333,-6.608308,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000702,1,benign,simple bone cyst,6.9624176,-4.8653398,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000708,1,benign,osteochondroma,9.586043,-4.5621467,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000712,1,benign,osteochondroma,7.026343,-4.982657,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000717,1,benign,multiple osteochondromas,3.8932827,-6.7369227,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000722,1,benign,simple bone cyst,7.0252523,-4.9305606,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000723,1,benign,osteochondroma,5.8738794,-5.8471303,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000725,1,benign,osteochondroma,5.5266957,-6.146612,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000731,1,benign,osteochondroma,6.2365904,-5.4402323,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000738,1,benign,osteochondroma,6.4916916,-5.153272,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000740,1,benign,simple bone cyst,6.9224157,-4.957157,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000744,1,benign,osteochondroma,4.592885,-6.179285,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000747,1,benign,osteochondroma,4.727899,-6.5260015,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000757,1,benign,simple bone cyst,5.913237,-5.7514052,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000763,1,benign,osteochondroma,5.0819964,-6.3812666,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000775,1,benign,osteochondroma,6.390471,-5.3179917,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000778,1,benign,multiple osteochondromas,5.3377156,-5.8805165,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000784,1,benign,osteochondroma,4.3592505,-6.7048454,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000786,1,benign,simple bone cyst,11.112017,-3.949678,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000788,1,benign,other bt,6.885992,-5.0625057,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000803,1,benign,giant cell tumor,4.800257,-6.2277374,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000808,1,benign,simple bone cyst,4.0736547,-6.673644,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000812,1,benign,giant cell tumor,5.506785,-5.80571,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000817,1,benign,multiple osteochondromas,3.862643,-6.488529,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000818,1,benign,multiple osteochondromas,3.929423,-6.4519625,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000819,1,benign,giant cell tumor,7.157818,1.1932889,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000827,1,benign,giant cell tumor,7.3344727,1.0564755,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000839,1,benign,giant cell tumor,4.9956193,-5.9472256,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000843,1,benign,osteochondroma,5.965461,-5.3665304,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000846,1,benign,osteochondroma,5.793242,-5.800155,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000847,1,benign,osteochondroma,6.797243,-5.0157366,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000848,1,benign,osteochondroma,6.685384,-5.0383964,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000865,1,benign,osteochondroma,7.298775,-4.7956123,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000870,1,benign,osteochondroma,6.848913,-4.9282465,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000882,1,benign,osteochondroma,4.417545,-6.089585,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000888,1,benign,osteochondroma,4.053294,-6.6909375,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000891,1,benign,osteochondroma,5.778646,-5.910344,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000895,1,benign,osteochondroma,4.171695,-6.1003833,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000904,1,benign,osteochondroma,5.7496104,-5.715588,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000907,1,benign,osteochondroma,4.0607824,-6.507601,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000909,1,benign,osteochondroma,6.6985044,-4.8699036,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000911,1,benign,osteochondroma,4.415982,-6.330739,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000915,1,benign,multiple osteochondromas,4.0973725,-6.360127,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000922,1,benign,osteochondroma,6.3969407,-5.248898,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000923,1,benign,osteochondroma,4.5289845,-6.2612147,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000924,1,benign,osteochondroma,4.5511465,-6.27025,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000926,1,benign,osteochondroma,4.448974,-6.039034,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000935,1,benign,osteochondroma,4.4482236,-6.102683,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000939,1,benign,multiple osteochondromas,5.121565,-5.6752987,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000940,1,benign,multiple osteochondromas,4.9727545,-5.748922,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000941,1,benign,multiple osteochondromas,4.577106,-6.1544776,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000942,1,benign,multiple osteochondromas,4.616454,-6.0368066,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000963,1,benign,multiple osteochondromas,3.8220236,-6.719302,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000967,1,benign,multiple osteochondromas,4.326421,-6.042593,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000980,1,benign,osteochondroma,6.886536,-4.8014755,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000989,1,benign,osteochondroma,4.5529013,-6.346582,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000990,1,benign,osteochondroma,5.9253364,-5.642494,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000991,1,benign,osteochondroma,4.0835705,-6.612883,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000994,1,benign,multiple osteochondromas,3.9344554,-6.415543,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000997,1,benign,multiple osteochondromas,4.1019006,-6.1229787,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000998,1,benign,multiple osteochondromas,4.187834,-6.106303,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001009,1,benign,multiple osteochondromas,4.5571127,-5.807508,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001023,1,benign,osteochondroma,5.770045,-5.864873,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001024,1,benign,osteochondroma,6.030506,-5.65594,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001027,1,benign,osteochondroma,4.5742083,-6.2364435,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001028,1,benign,osteochondroma,4.0792303,-6.7508464,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001030,1,benign,other bt,4.5045457,-5.827786,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001038,1,benign,osteochondroma,4.8147917,-5.9403825,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001051,1,benign,other bt,4.908208,-6.173414,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001053,1,benign,osteochondroma,5.6042385,-5.765495,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001054,1,benign,osteochondroma,5.6275816,-5.91431,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001062,1,benign,osteochondroma,5.2413435,-5.833911,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001074,1,benign,other bt,7.023076,-5.067801,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001078,1,benign,multiple osteochondromas,4.628682,-5.8579774,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001079,1,benign,multiple osteochondromas,4.141961,-6.3717318,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001080,1,benign,multiple osteochondromas,4.097609,-6.389081,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001081,1,benign,multiple osteochondromas,4.4528604,-6.250873,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001088,1,benign,multiple osteochondromas,4.4928465,-6.150016,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001092,1,benign,multiple osteochondromas,4.513518,-6.227473,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001100,1,benign,multiple osteochondromas,4.0832076,-6.5881143,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001102,1,benign,multiple osteochondromas,4.5153756,-5.9731946,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001113,1,benign,osteochondroma,5.879302,-5.8352785,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001125,1,benign,osteochondroma,6.15059,-5.3144417,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001129,1,benign,osteochondroma,5.31747,-5.892921,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001134,1,benign,other bt,6.555617,-5.2408824,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001135,1,benign,other bt,6.112468,-5.5115013,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001140,1,benign,osteochondroma,4.4141893,-6.095788,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001142,1,benign,multiple osteochondromas,4.2775655,-6.233458,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001149,1,benign,other bt,6.317719,-5.2432885,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001150,1,benign,other bt,6.2454224,-5.4124556,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001156,1,benign,other bt,7.1195836,-4.7614493,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001158,1,benign,osteochondroma,6.5486846,-5.1261516,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001160,1,benign,osteochondroma,4.349828,-6.033559,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001173,1,benign,multiple osteochondromas,4.5643687,-5.787394,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001191,1,benign,synovial osteochondroma,5.8760924,-5.780744,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001192,1,benign,osteochondroma,5.8364015,-5.7162056,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001199,1,benign,synovial osteochondroma,4.15572,-6.804035,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001200,1,benign,osteochondroma,4.1182723,-6.166239,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001204,1,benign,synovial osteochondroma,4.639741,-6.181606,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001205,1,benign,synovial osteochondroma,4.6058965,-6.0226007,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001210,1,benign,synovial osteochondroma,4.7761006,-6.0280056,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001218,1,benign,osteochondroma,4.6279325,-6.431899,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001219,1,benign,osteochondroma,5.856139,-5.800914,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001222,1,benign,synovial osteochondroma,5.4011035,-5.926962,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001223,1,benign,osteochondroma,4.1614456,-6.669084,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001230,1,benign,synovial osteochondroma,5.2330303,-5.7077255,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001231,1,benign,osteochondroma,7.4127984,-4.553402,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001234,1,benign,synovial osteochondroma,7.0463758,-4.759813,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001235,1,benign,osteochondroma,5.9136314,-5.8454823,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001242,1,benign,synovial osteochondroma,5.1099234,-5.7994075,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001247,1,benign,osteochondroma,4.972405,-6.061663,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001249,1,benign,other bt,6.6389747,-5.0913444,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001253,1,benign,osteochondroma,3.835874,-6.5374603,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001256,1,benign,osteochondroma,5.8081794,-5.841053,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001263,1,benign,osteochondroma,6.0736117,-5.5503974,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001277,1,benign,osteochondroma,5.033067,-5.907559,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001278,1,benign,osteochondroma,5.7017894,-5.853652,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001287,1,benign,other bt,3.8072307,-6.7001505,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001291,1,benign,osteochondroma,5.160768,-5.643736,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001293,1,benign,osteochondroma,4.145429,-6.674338,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001300,1,benign,osteochondroma,4.0769787,-6.7107472,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001303,1,benign,multiple osteochondromas,4.611685,-5.846562,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001304,1,benign,multiple osteochondromas,5.5544147,-5.6002154,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001306,1,benign,multiple osteochondromas,4.1775684,-6.0613146,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001314,1,benign,other bt,4.396415,-6.302326,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001322,1,benign,osteochondroma,5.8799644,-5.5991955,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001330,1,benign,osteofibroma,4.8859177,-5.671832,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001332,1,benign,osteofibroma,6.8476872,-5.10854,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001334,1,benign,osteochondroma,7.7814364,-4.2732067,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001335,1,benign,osteochondroma,4.4845266,-6.295692,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001346,1,benign,multiple osteochondromas,5.089167,-5.996848,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001348,1,benign,multiple osteochondromas,5.2443585,-5.8769703,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001352,2,malignant,osteosarcoma,0.17328341,9.018039,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001355,1,benign,simple bone cyst,5.8065195,-5.4303145,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001356,1,benign,multiple osteochondromas,5.5805707,-5.7282267,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001357,1,benign,multiple osteochondromas,4.043251,-6.319973,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001361,1,benign,osteochondroma,5.8215337,-5.7528014,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001364,2,malignant,osteosarcoma,0.006646631,8.596713,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001368,1,benign,osteochondroma,9.586878,-3.6402256,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001376,2,malignant,osteosarcoma,0.097601615,8.803568,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001379,2,malignant,other mt,9.212057,-3.435063,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001385,2,malignant,osteosarcoma,0.022339312,8.909947,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001392,1,benign,osteochondroma,5.1637287,-6.3397374,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001401,1,benign,giant cell tumor,4.641286,-6.0258474,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001409,2,malignant,osteosarcoma,0.09256604,8.776065,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001414,2,malignant,osteosarcoma,0.20150864,9.073798,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001416,1,benign,multiple osteochondromas,4.0207415,-6.2789516,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001418,1,benign,osteochondroma,6.772378,-5.1271243,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001419,2,malignant,osteosarcoma,6.688247,-5.2274065,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001421,1,benign,osteochondroma,4.188286,-6.080817,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001422,1,benign,osteochondroma,6.450715,-5.21588,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001423,1,benign,osteochondroma,6.4991765,-5.2307925,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001424,1,benign,multiple osteochondromas,4.0481386,-6.2049146,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001425,1,benign,osteochondroma,6.20771,-5.5548744,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001428,1,benign,osteochondroma,5.8439026,-5.833377,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001430,2,malignant,osteosarcoma,0.013318168,8.826116,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001435,1,benign,simple bone cyst,3.8297052,-6.591509,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001436,1,benign,simple bone cyst,3.966562,-6.771497,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001439,2,malignant,other mt,0.37814292,8.970522,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001447,1,benign,osteochondroma,4.18217,-6.722607,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001450,1,benign,osteochondroma,4.067122,-6.6917233,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001463,1,benign,simple bone cyst,4.030748,-6.2057047,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001470,1,benign,osteochondroma,4.424161,-6.116773,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001477,1,benign,multiple osteochondromas,4.9562383,-6.164565,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001478,1,benign,multiple osteochondromas,4.8627133,-6.2098203,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001483,2,malignant,osteosarcoma,10.473785,-3.857316,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001486,2,malignant,osteosarcoma,0.03688772,8.949403,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001494,1,benign,giant cell tumor,7.75412,-4.3283234,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001499,1,benign,giant cell tumor,8.423446,-4.1902237,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001501,1,benign,giant cell tumor,6.1633587,-5.3397374,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001504,2,malignant,osteosarcoma,0.041422676,9.015127,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001513,1,benign,giant cell tumor,4.2979045,-6.6895213,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001523,1,benign,simple bone cyst,7.9251885,-4.135445,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001526,1,benign,giant cell tumor,5.698677,-5.436551,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001528,1,benign,multiple osteochondromas,3.8273492,-6.3964543,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001530,1,benign,multiple osteochondromas,6.586249,-5.1672096,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001555,1,benign,multiple osteochondromas,4.194203,-6.3679066,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001556,1,benign,multiple osteochondromas,5.2255635,-6.023954,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001564,1,benign,multiple osteochondromas,3.8658354,-6.7234592,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001571,1,benign,osteochondroma,4.3958592,-6.177416,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001574,2,malignant,osteosarcoma,0.16408938,8.4212265,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001580,1,benign,giant cell tumor,4.7888813,-5.7075424,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001591,1,benign,multiple osteochondromas,4.2071466,-6.6460724,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001593,1,benign,osteochondroma,4.8007464,-6.5340276,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001596,1,benign,simple bone cyst,5.9169507,-5.5249934,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001599,2,malignant,other mt,3.79339,-6.762275,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001623,1,benign,osteochondroma,7.1608763,-4.7465706,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001626,2,malignant,osteosarcoma,0.045431767,8.718517,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001627,1,benign,simple bone cyst,5.753654,-5.8991556,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001632,1,benign,simple bone cyst,10.51976,-3.8919773,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001636,1,benign,multiple osteochondromas,5.114227,-5.812789,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001637,1,benign,multiple osteochondromas,4.224618,-6.0782914,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001645,1,benign,osteofibroma,5.176141,-5.6065197,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001647,2,malignant,osteosarcoma,0.09963656,8.785114,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001653,1,benign,osteofibroma,11.543431,-4.448155,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001662,1,benign,multiple osteochondromas,4.0018196,-6.1991386,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001669,1,benign,multiple osteochondromas,4.8511915,-5.867825,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001671,1,benign,synovial osteochondroma,11.214612,-3.8267233,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001675,2,malignant,osteosarcoma,7.093593,1.3076092,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001679,1,benign,simple bone cyst,4.5642366,-5.841853,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001681,2,malignant,osteosarcoma,3.753382,-6.7743716,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001688,1,benign,multiple osteochondromas,3.7623568,-6.787976,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001692,1,benign,multiple osteochondromas,4.0639663,-6.2228475,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001694,1,benign,simple bone cyst,4.2895446,-6.011845,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001700,1,benign,giant cell tumor,3.7490513,-6.7787123,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001710,1,benign,osteofibroma,5.749183,-5.4351583,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001713,1,benign,multiple osteochondromas,4.058484,-6.2432303,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001717,2,malignant,other mt,0.084173486,9.104041,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001719,1,benign,osteofibroma,4.6397467,-5.873729,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001739,1,benign,simple bone cyst,4.935992,-5.787781,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001741,2,malignant,other mt,7.27813,1.271989,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001758,1,benign,other bt,6.6503983,-5.1195946,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001769,1,benign,other bt,11.748706,-4.507951,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001770,1,benign,other bt,10.294175,-4.04539,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001774,1,benign,osteochondroma,6.8085093,-5.0201697,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001775,1,benign,osteochondroma,5.7528906,-5.339182,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001779,1,benign,osteochondroma,5.826355,-5.498423,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001780,1,benign,osteochondroma,5.793728,-5.46367,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001782,1,benign,other bt,8.3790245,-4.1152797,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001786,1,benign,osteochondroma,4.718634,-5.8678555,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001807,1,benign,other bt,8.563999,-4.4207287,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001818,1,benign,other bt,10.229702,-4.1314673,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001822,1,benign,other bt,8.480501,-4.3918567,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001830,1,benign,multiple osteochondromas,5.4870167,-5.488674,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001838,2,malignant,other mt,4.6790323,-6.2276917,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001845,1,benign,other bt,6.7740383,-5.0213842,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001850,1,benign,simple bone cyst,4.427967,-5.871495,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001854,1,benign,simple bone cyst,4.5467744,-5.762991,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001856,1,benign,simple bone cyst,4.4832363,-5.8206453,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001858,1,benign,multiple osteochondromas,5.892644,-5.8145137,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001861,1,benign,multiple osteochondromas,6.1123247,-5.3008547,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001863,1,benign,multiple osteochondromas,5.9157825,-5.440136,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001864,1,benign,multiple osteochondromas,4.2241864,-5.911861,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001866,2,malignant,other mt,5.4877944,-5.6548176,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001867,2,malignant,osteosarcoma,5.086375,-5.643359,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001883,0,no_tumor,no_tumor,5.41185,-5.565241,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001891,0,no_tumor,no_tumor,7.7288527,-4.466635,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001897,0,no_tumor,no_tumor,11.960096,-4.7185054,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001898,0,no_tumor,no_tumor,12.112284,-5.0684543,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001900,0,no_tumor,no_tumor,10.737199,-4.7510915,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001911,0,no_tumor,no_tumor,12.024227,-4.833212,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001912,0,no_tumor,no_tumor,12.301695,-4.649639,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001917,0,no_tumor,no_tumor,12.140875,-4.943322,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001919,0,no_tumor,no_tumor,11.378445,-5.0418453,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001924,0,no_tumor,no_tumor,9.739399,-4.2710886,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001927,0,no_tumor,no_tumor,11.296184,-4.2254343,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001931,0,no_tumor,no_tumor,12.184506,-4.971273,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001933,0,no_tumor,no_tumor,11.950017,-4.9535737,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001935,0,no_tumor,no_tumor,11.96322,-4.229813,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001937,0,no_tumor,no_tumor,12.292124,-4.4048877,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001938,0,no_tumor,no_tumor,9.416564,2.5029855,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001941,0,no_tumor,no_tumor,12.319914,-4.3864794,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001944,0,no_tumor,no_tumor,11.99481,-4.740213,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001946,0,no_tumor,no_tumor,10.9206505,-4.607127,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001967,0,no_tumor,no_tumor,11.214193,-4.601684,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001968,0,no_tumor,no_tumor,11.825386,-5.016076,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001969,0,no_tumor,no_tumor,12.129208,-5.159469,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001975,0,no_tumor,no_tumor,12.292732,-4.895439,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001977,0,no_tumor,no_tumor,12.330999,-4.489157,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001983,0,no_tumor,no_tumor,10.1905,-4.528407,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001991,0,no_tumor,no_tumor,11.539827,-3.804222,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001992,0,no_tumor,no_tumor,11.4640045,-3.7424533,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001996,0,no_tumor,no_tumor,12.175522,-4.3964763,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002003,0,no_tumor,no_tumor,11.938352,-4.9330473,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002009,0,no_tumor,no_tumor,11.4139,-3.7865844,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002030,0,no_tumor,no_tumor,12.245204,-4.3645616,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002031,0,no_tumor,no_tumor,10.141253,-4.2452383,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002036,0,no_tumor,no_tumor,12.229844,-4.370213,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002038,0,no_tumor,no_tumor,11.400841,-3.795373,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002041,0,no_tumor,no_tumor,10.704717,-4.600832,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002043,0,no_tumor,no_tumor,11.840276,-5.013333,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002052,0,no_tumor,no_tumor,11.458917,-3.76894,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002053,0,no_tumor,no_tumor,12.592173,-4.531965,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002060,0,no_tumor,no_tumor,10.315869,-4.021982,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002066,0,no_tumor,no_tumor,11.389634,-4.4079823,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002067,0,no_tumor,no_tumor,7.22741,-4.9380956,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002071,0,no_tumor,no_tumor,11.738424,-3.982599,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002086,0,no_tumor,no_tumor,11.519523,-5.001643,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002088,0,no_tumor,no_tumor,11.36261,-4.999924,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002099,0,no_tumor,no_tumor,11.454139,-4.5241594,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002105,0,no_tumor,no_tumor,9.760739,-4.709607,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002107,0,no_tumor,no_tumor,9.901707,-4.736078,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002108,0,no_tumor,no_tumor,10.077035,-4.758327,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002112,0,no_tumor,no_tumor,12.38434,-4.557166,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002115,0,no_tumor,no_tumor,11.163296,-5.0224686,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002119,0,no_tumor,no_tumor,11.94064,-4.729609,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002127,0,no_tumor,no_tumor,12.216494,-4.993132,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002129,0,no_tumor,no_tumor,10.82018,-4.545632,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002134,0,no_tumor,no_tumor,11.345292,-4.8487678,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002138,0,no_tumor,no_tumor,9.872495,-4.752415,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002139,0,no_tumor,no_tumor,12.110427,-4.392612,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002142,0,no_tumor,no_tumor,10.2257805,-4.577169,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002143,0,no_tumor,no_tumor,10.867826,-4.9364967,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002154,0,no_tumor,no_tumor,10.800174,-4.3321004,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002157,0,no_tumor,no_tumor,11.288189,-4.41109,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002165,0,no_tumor,no_tumor,9.536638,-3.2566402,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002166,0,no_tumor,no_tumor,11.872065,-5.1916275,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002168,0,no_tumor,no_tumor,10.38211,-4.1832976,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002171,0,no_tumor,no_tumor,12.2491,-5.093039,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002174,0,no_tumor,no_tumor,12.187594,-4.54652,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002177,0,no_tumor,no_tumor,12.108784,-5.1274853,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002184,0,no_tumor,no_tumor,11.191152,-4.6560817,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002192,0,no_tumor,no_tumor,11.331457,-4.861532,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002199,0,no_tumor,no_tumor,12.561655,-4.542875,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002200,0,no_tumor,no_tumor,9.64478,-4.3409534,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002207,0,no_tumor,no_tumor,11.438692,-5.0526776,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002210,0,no_tumor,no_tumor,11.757816,-4.565768,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002212,0,no_tumor,no_tumor,11.796932,-4.729115,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002218,0,no_tumor,no_tumor,11.379671,-5.1151247,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002219,0,no_tumor,no_tumor,11.443598,-4.731174,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002220,0,no_tumor,no_tumor,11.608463,-4.4807825,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002221,0,no_tumor,no_tumor,11.609737,-4.4395914,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002222,0,no_tumor,no_tumor,11.116008,-3.9933572,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002229,0,no_tumor,no_tumor,11.120958,-4.9376907,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002234,0,no_tumor,no_tumor,10.513806,-4.2773194,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002235,0,no_tumor,no_tumor,11.989873,-4.3896704,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002239,0,no_tumor,no_tumor,9.000127,-4.0783596,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002242,0,no_tumor,no_tumor,12.516293,-4.641925,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002248,0,no_tumor,no_tumor,8.573464,-4.4818616,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002249,0,no_tumor,no_tumor,11.529641,-3.792154,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002250,0,no_tumor,no_tumor,11.045433,-4.9770555,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002251,0,no_tumor,no_tumor,12.183814,-5.13161,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002262,0,no_tumor,no_tumor,11.570929,-3.8320205,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002273,0,no_tumor,no_tumor,12.27408,-4.940781,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002279,0,no_tumor,no_tumor,9.339383,-3.7275448,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002283,0,no_tumor,no_tumor,10.913806,-4.7344136,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002284,0,no_tumor,no_tumor,12.432179,-5.0360284,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002288,0,no_tumor,no_tumor,11.850512,-5.0628586,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002290,0,no_tumor,no_tumor,11.968482,-5.1706915,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002295,0,no_tumor,no_tumor,10.872171,-5.0078406,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002297,0,no_tumor,no_tumor,9.328967,-3.5438204,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002300,0,no_tumor,no_tumor,9.239298,-3.891388,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002301,0,no_tumor,no_tumor,9.4499,-3.9315429,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002306,0,no_tumor,no_tumor,10.843198,-4.9451156,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002318,0,no_tumor,no_tumor,8.894145,-4.1196675,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002321,0,no_tumor,no_tumor,11.270888,-4.7192883,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002336,0,no_tumor,no_tumor,11.040726,-4.0421166,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002347,0,no_tumor,no_tumor,11.981854,-4.669395,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002349,0,no_tumor,no_tumor,12.10907,-4.3104796,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002350,0,no_tumor,no_tumor,11.100303,-4.979852,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002351,0,no_tumor,no_tumor,10.8877,-4.797249,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002353,0,no_tumor,no_tumor,11.375517,-3.8754342,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002358,0,no_tumor,no_tumor,10.574201,-4.571232,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002363,0,no_tumor,no_tumor,12.158045,-4.82257,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002365,0,no_tumor,no_tumor,11.793676,-4.7122626,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002374,0,no_tumor,no_tumor,11.29237,-5.0973415,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002386,0,no_tumor,no_tumor,11.457641,-4.5091767,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002394,0,no_tumor,no_tumor,11.62466,-3.9315133,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002395,0,no_tumor,no_tumor,10.134645,-4.797922,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002396,0,no_tumor,no_tumor,12.403381,-4.83936,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002400,0,no_tumor,no_tumor,7.0870457,-4.935486,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002402,0,no_tumor,no_tumor,11.875352,-5.087751,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002406,0,no_tumor,no_tumor,10.9829,-4.026508,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002411,0,no_tumor,no_tumor,10.484504,-4.4291244,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002412,0,no_tumor,no_tumor,12.266636,-4.542696,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002416,0,no_tumor,no_tumor,11.93859,-5.1705894,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002420,0,no_tumor,no_tumor,6.880404,-5.0855503,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002422,0,no_tumor,no_tumor,11.31018,-4.780533,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002429,0,no_tumor,no_tumor,9.520743,-3.9283702,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002446,0,no_tumor,no_tumor,10.297745,-4.593218,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002450,0,no_tumor,no_tumor,11.924433,-5.174144,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002451,0,no_tumor,no_tumor,11.234926,-3.943321,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002452,0,no_tumor,no_tumor,11.529935,-4.59098,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002456,0,no_tumor,no_tumor,11.425719,-4.3179893,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002458,0,no_tumor,no_tumor,10.582597,-4.7509274,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002459,0,no_tumor,no_tumor,8.8570385,-4.0121317,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002466,0,no_tumor,no_tumor,11.889991,-4.6661325,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002469,0,no_tumor,no_tumor,10.283015,-4.732028,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002475,0,no_tumor,no_tumor,11.383824,-5.0846343,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002479,0,no_tumor,no_tumor,10.296952,-3.2781265,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002481,0,no_tumor,no_tumor,11.0394535,-4.93989,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002482,0,no_tumor,no_tumor,12.475345,-5.113607,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002486,0,no_tumor,no_tumor,12.447341,-5.118328,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002487,0,no_tumor,no_tumor,11.35118,-4.79919,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002489,0,no_tumor,no_tumor,9.519133,-4.05429,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002494,0,no_tumor,no_tumor,11.850451,-4.632898,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002496,0,no_tumor,no_tumor,10.809213,-4.950208,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002499,0,no_tumor,no_tumor,10.324698,-4.701737,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002518,0,no_tumor,no_tumor,11.585805,-4.4509106,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002519,0,no_tumor,no_tumor,11.168917,-4.535045,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002536,0,no_tumor,no_tumor,11.173118,-5.033719,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002537,0,no_tumor,no_tumor,11.417076,-4.4736447,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002547,0,no_tumor,no_tumor,11.605473,-5.004696,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002548,0,no_tumor,no_tumor,10.330937,-4.607796,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002550,0,no_tumor,no_tumor,10.963819,-4.0447745,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002561,0,no_tumor,no_tumor,10.713292,-4.567751,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002562,0,no_tumor,no_tumor,10.00749,-4.3383455,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002569,0,no_tumor,no_tumor,10.685,-4.6439533,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002573,0,no_tumor,no_tumor,11.095189,-4.2218666,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002574,0,no_tumor,no_tumor,10.979278,-3.8617423,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002580,0,no_tumor,no_tumor,11.944691,-4.644453,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002582,0,no_tumor,no_tumor,11.804444,-4.004542,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002589,0,no_tumor,no_tumor,11.5982895,-4.4967484,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002590,0,no_tumor,no_tumor,11.774777,-4.560427,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002592,0,no_tumor,no_tumor,9.587349,-4.3040524,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002611,0,no_tumor,no_tumor,12.387951,-5.0052657,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002623,0,no_tumor,no_tumor,10.325369,-4.0116205,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002624,0,no_tumor,no_tumor,11.107974,-4.1204314,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002632,0,no_tumor,no_tumor,10.284088,-4.0739193,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002633,0,no_tumor,no_tumor,11.263097,-4.4491544,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002635,0,no_tumor,no_tumor,11.487582,-4.511723,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002650,0,no_tumor,no_tumor,11.63773,-4.7159076,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002653,0,no_tumor,no_tumor,11.094942,-4.440202,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002660,0,no_tumor,no_tumor,9.637067,-3.6918316,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002661,0,no_tumor,no_tumor,11.022223,-4.73767,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002671,0,no_tumor,no_tumor,11.124724,-4.831174,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002678,0,no_tumor,no_tumor,12.092518,-4.3553863,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002680,0,no_tumor,no_tumor,12.248381,-4.407616,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002681,0,no_tumor,no_tumor,10.955716,-4.7308125,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002700,0,no_tumor,no_tumor,9.938884,2.2517025,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002704,0,no_tumor,no_tumor,9.072847,-3.8007977,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002706,0,no_tumor,no_tumor,10.4989395,-4.84023,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002711,0,no_tumor,no_tumor,9.321272,-3.9084396,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002727,0,no_tumor,no_tumor,11.279888,-4.338573,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002733,0,no_tumor,no_tumor,11.906893,-4.6684,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002741,0,no_tumor,no_tumor,11.802744,-4.5747952,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002749,0,no_tumor,no_tumor,12.524338,-4.9855847,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002756,0,no_tumor,no_tumor,12.1116905,-4.4201503,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002760,0,no_tumor,no_tumor,10.971578,-4.068005,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002766,0,no_tumor,no_tumor,9.518451,-3.4719574,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002767,0,no_tumor,no_tumor,9.400842,-3.6194746,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002768,0,no_tumor,no_tumor,8.787771,-3.9853845,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002769,0,no_tumor,no_tumor,11.741543,-4.0450106,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002772,0,no_tumor,no_tumor,11.201148,-4.402212,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002774,0,no_tumor,no_tumor,10.967704,-4.021894,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002783,0,no_tumor,no_tumor,9.735295,-4.1208076,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002785,0,no_tumor,no_tumor,11.959614,-5.1570067,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002804,0,no_tumor,no_tumor,11.354899,-4.148591,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002808,0,no_tumor,no_tumor,10.579005,-4.183833,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002811,0,no_tumor,no_tumor,8.923272,-4.0553293,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002814,0,no_tumor,no_tumor,10.122673,-4.383222,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002818,0,no_tumor,no_tumor,11.536432,-4.444032,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002831,0,no_tumor,no_tumor,12.544714,-4.567678,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002833,0,no_tumor,no_tumor,9.76805,-3.871108,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002834,0,no_tumor,no_tumor,10.65315,-3.9386523,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002835,0,no_tumor,no_tumor,9.817966,-4.1137705,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002836,0,no_tumor,no_tumor,11.567034,-4.5331416,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002841,0,no_tumor,no_tumor,12.2998705,-4.4486995,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002842,0,no_tumor,no_tumor,11.838764,-4.061186,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002857,0,no_tumor,no_tumor,11.7735405,-4.6908274,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002858,0,no_tumor,no_tumor,11.062646,-4.093945,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002862,0,no_tumor,no_tumor,11.77136,-4.9193473,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002865,0,no_tumor,no_tumor,11.275736,-4.2509327,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002872,0,no_tumor,no_tumor,11.471287,-5.0110126,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002873,0,no_tumor,no_tumor,9.177602,-3.973642,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002891,0,no_tumor,no_tumor,12.332185,-4.7616396,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002901,0,no_tumor,no_tumor,11.746667,-4.865695,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002915,0,no_tumor,no_tumor,10.416123,-4.380358,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002921,0,no_tumor,no_tumor,10.893853,-4.0123754,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002923,0,no_tumor,no_tumor,9.937104,-3.959294,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002926,0,no_tumor,no_tumor,12.476243,-5.0952435,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002929,0,no_tumor,no_tumor,8.360878,1.3341354,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002931,0,no_tumor,no_tumor,11.44695,-4.9300723,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002947,0,no_tumor,no_tumor,9.680616,-3.5511646,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002948,0,no_tumor,no_tumor,10.490517,1.7396873,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002951,0,no_tumor,no_tumor,8.425075,-4.112465,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002952,0,no_tumor,no_tumor,9.310912,-3.748411,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002955,0,no_tumor,no_tumor,11.494277,-5.046586,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002956,0,no_tumor,no_tumor,9.640728,-3.3826644,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002968,0,no_tumor,no_tumor,12.237731,-4.6306405,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002974,0,no_tumor,no_tumor,11.55369,-4.991476,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002978,0,no_tumor,no_tumor,9.942689,-4.625033,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002986,0,no_tumor,no_tumor,12.376279,-5.1248927,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002988,0,no_tumor,no_tumor,10.302665,-3.2114139,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002989,0,no_tumor,no_tumor,11.108331,-4.457406,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002993,0,no_tumor,no_tumor,10.065445,-4.392477,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002996,0,no_tumor,no_tumor,10.320322,-4.237331,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002999,0,no_tumor,no_tumor,12.33753,-4.58197,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003001,0,no_tumor,no_tumor,11.234436,-4.4862976,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003002,0,no_tumor,no_tumor,12.274834,-4.974356,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003006,0,no_tumor,no_tumor,10.44851,-4.622929,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003008,0,no_tumor,no_tumor,9.69632,-4.300757,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003013,0,no_tumor,no_tumor,12.427164,-4.4827814,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003014,0,no_tumor,no_tumor,11.43641,-4.269568,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003032,0,no_tumor,no_tumor,11.296738,-4.759957,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003033,0,no_tumor,no_tumor,12.13281,-4.7347145,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003040,0,no_tumor,no_tumor,9.780822,-3.9171057,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003041,0,no_tumor,no_tumor,11.007836,-4.5226946,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003045,0,no_tumor,no_tumor,10.594183,-4.0995307,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003057,0,no_tumor,no_tumor,12.524042,-5.0888977,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003064,0,no_tumor,no_tumor,10.14343,-3.3183367,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003068,0,no_tumor,no_tumor,11.596649,-4.9211383,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003074,0,no_tumor,no_tumor,12.046608,-4.3165464,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003077,0,no_tumor,no_tumor,9.777621,-4.009727,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003088,0,no_tumor,no_tumor,11.131836,-3.6885147,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003094,0,no_tumor,no_tumor,9.62667,-3.2700956,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003095,0,no_tumor,no_tumor,12.222895,-5.1059737,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003099,0,no_tumor,no_tumor,8.354826,-4.153197,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003107,0,no_tumor,no_tumor,12.483161,-5.068066,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003108,0,no_tumor,no_tumor,10.307689,-3.9400816,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003126,0,no_tumor,no_tumor,9.73907,-4.664599,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003130,0,no_tumor,no_tumor,10.657348,-4.7997637,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003133,0,no_tumor,no_tumor,10.440614,-4.38328,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003136,0,no_tumor,no_tumor,11.447007,-4.478235,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003144,0,no_tumor,no_tumor,11.8252,-4.905583,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003148,0,no_tumor,no_tumor,12.57038,-4.7188525,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003151,0,no_tumor,no_tumor,12.606294,-4.922765,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003154,0,no_tumor,no_tumor,8.534084,1.3136872,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003155,0,no_tumor,no_tumor,12.635655,-4.728453,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003163,0,no_tumor,no_tumor,11.449789,-4.6580505,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003166,0,no_tumor,no_tumor,11.286737,-4.9296904,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003173,0,no_tumor,no_tumor,11.922697,-5.1660404,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003177,0,no_tumor,no_tumor,9.755338,-3.9112496,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003184,0,no_tumor,no_tumor,10.822981,-4.2847757,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003185,0,no_tumor,no_tumor,10.831916,-4.269026,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003191,0,no_tumor,no_tumor,12.046046,-4.7961144,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003194,0,no_tumor,no_tumor,12.603506,-4.5724306,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003196,0,no_tumor,no_tumor,10.138746,-4.771751,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003197,0,no_tumor,no_tumor,10.21086,-3.8874824,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003204,0,no_tumor,no_tumor,10.067872,-4.824396,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003210,0,no_tumor,no_tumor,7.008512,-4.804885,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003212,0,no_tumor,no_tumor,9.941636,-4.775178,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003218,0,no_tumor,no_tumor,11.876294,-5.1453357,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003219,0,no_tumor,no_tumor,11.9548025,-5.2325535,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003226,0,no_tumor,no_tumor,11.9119835,-5.1393347,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003228,0,no_tumor,no_tumor,11.051777,-4.4522395,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003229,0,no_tumor,no_tumor,7.946834,-3.899845,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003241,0,no_tumor,no_tumor,7.4573755,-4.600839,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003242,0,no_tumor,no_tumor,7.353882,-4.645543,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003251,0,no_tumor,no_tumor,10.904934,-4.0322003,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003252,0,no_tumor,no_tumor,10.466428,-4.0404687,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003270,0,no_tumor,no_tumor,12.176338,-5.1555433,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003271,0,no_tumor,no_tumor,12.50196,-5.1666527,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003277,0,no_tumor,no_tumor,7.7818737,-4.234166,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003285,0,no_tumor,no_tumor,9.478897,-4.267442,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003287,0,no_tumor,no_tumor,10.200274,-3.9608538,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003294,0,no_tumor,no_tumor,10.931744,-4.29653,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003300,0,no_tumor,no_tumor,6.647135,-5.0388613,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003308,0,no_tumor,no_tumor,11.494027,-4.784144,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003310,0,no_tumor,no_tumor,10.254238,-3.9748876,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003313,0,no_tumor,no_tumor,10.952472,-4.4426146,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003335,0,no_tumor,no_tumor,9.514825,-3.203976,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003344,0,no_tumor,no_tumor,12.03575,-4.827127,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003348,0,no_tumor,no_tumor,7.673085,-4.6049294,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003355,0,no_tumor,no_tumor,11.2201805,-3.6556537,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003364,0,no_tumor,no_tumor,12.4843235,-4.590426,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003373,0,no_tumor,no_tumor,8.07065,-4.553938,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003384,0,no_tumor,no_tumor,7.0434065,-4.9162874,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003385,0,no_tumor,no_tumor,11.95558,-4.7238307,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003387,0,no_tumor,no_tumor,7.4269886,-4.736962,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003393,0,no_tumor,no_tumor,10.401694,-4.399664,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003394,0,no_tumor,no_tumor,12.159621,-4.6243873,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003405,0,no_tumor,no_tumor,6.5495996,-5.137921,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003406,0,no_tumor,no_tumor,7.685032,-4.3840804,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003409,0,no_tumor,no_tumor,9.255786,-3.810897,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003423,0,no_tumor,no_tumor,11.664911,-5.167995,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003430,0,no_tumor,no_tumor,9.410279,-3.2451415,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003431,0,no_tumor,no_tumor,5.360519,-5.6427355,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003449,0,no_tumor,no_tumor,10.114017,-4.112137,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003450,0,no_tumor,no_tumor,11.318949,-4.5961933,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003451,0,no_tumor,no_tumor,12.602882,-4.9992704,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003454,0,no_tumor,no_tumor,10.642101,-4.8651013,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003456,0,no_tumor,no_tumor,5.162781,-6.3882933,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003459,0,no_tumor,no_tumor,12.327723,-5.1410108,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003466,0,no_tumor,no_tumor,9.520634,-3.6613667,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003467,0,no_tumor,no_tumor,12.02885,-4.440568,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003470,0,no_tumor,no_tumor,6.202415,-5.306437,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003483,0,no_tumor,no_tumor,9.203583,-3.83215,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003485,0,no_tumor,no_tumor,8.430022,1.4235708,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003491,0,no_tumor,no_tumor,9.8646145,-3.9486768,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003494,0,no_tumor,no_tumor,10.394494,-3.1426425,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003503,0,no_tumor,no_tumor,9.323222,-3.80308,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003506,0,no_tumor,no_tumor,9.314199,-3.3594186,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003507,0,no_tumor,no_tumor,9.207847,-3.9004061,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003517,0,no_tumor,no_tumor,10.317351,-3.2465045,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003521,0,no_tumor,no_tumor,11.740532,-4.596243,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003524,0,no_tumor,no_tumor,11.08113,-3.6247993,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003534,0,no_tumor,no_tumor,9.085295,-3.3743672,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003536,0,no_tumor,no_tumor,9.408458,2.330929,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003538,0,no_tumor,no_tumor,11.685834,-3.9996176,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003540,0,no_tumor,no_tumor,11.676466,-4.7814627,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003545,0,no_tumor,no_tumor,11.53797,-4.416605,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003553,0,no_tumor,no_tumor,9.225926,-3.8937578,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003554,0,no_tumor,no_tumor,10.293971,-3.2190304,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003570,0,no_tumor,no_tumor,11.034897,-3.7586744,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003572,0,no_tumor,no_tumor,9.954764,-3.4526558,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003577,0,no_tumor,no_tumor,9.916216,-3.8760822,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003585,0,no_tumor,no_tumor,10.458836,-3.0518568,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003604,0,no_tumor,no_tumor,11.8786125,-4.01619,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003607,0,no_tumor,no_tumor,7.8828526,-4.2299185,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003608,0,no_tumor,no_tumor,9.407104,-3.8171902,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003616,0,no_tumor,no_tumor,9.556643,-3.7200994,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003625,0,no_tumor,no_tumor,10.446894,-4.0023136,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003631,0,no_tumor,no_tumor,11.22607,-4.1861706,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003636,0,no_tumor,no_tumor,7.6116014,-4.452979,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003638,0,no_tumor,no_tumor,9.468265,1.6457994,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003642,0,no_tumor,no_tumor,9.3871355,-3.777935,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003646,0,no_tumor,no_tumor,8.664797,-3.9889874,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003654,0,no_tumor,no_tumor,8.850827,-3.8671973,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003657,0,no_tumor,no_tumor,9.15185,-3.7456985,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003661,0,no_tumor,no_tumor,9.693193,-3.2518568,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003664,0,no_tumor,no_tumor,5.8275256,-5.6808767,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003665,0,no_tumor,no_tumor,8.804987,-4.116455,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003668,0,no_tumor,no_tumor,11.001984,-4.3304443,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003672,0,no_tumor,no_tumor,12.049565,-5.2934813,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003673,0,no_tumor,no_tumor,9.083233,-3.7430472,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003678,0,no_tumor,no_tumor,11.961864,-4.677949,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003681,0,no_tumor,no_tumor,8.502148,-4.128417,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003682,0,no_tumor,no_tumor,9.109375,-3.5042317,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003688,0,no_tumor,no_tumor,7.7287745,-4.2936406,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003694,0,no_tumor,no_tumor,11.46611,-4.8142753,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003695,0,no_tumor,no_tumor,12.012676,-4.7314672,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003701,0,no_tumor,no_tumor,11.166382,-4.4714384,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003710,0,no_tumor,no_tumor,10.055469,-3.9468043,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003712,0,no_tumor,no_tumor,8.836149,-4.0238214,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003726,0,no_tumor,no_tumor,9.352504,-3.6839132,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003728,0,no_tumor,no_tumor,6.451061,-5.297013,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003729,0,no_tumor,no_tumor,4.0676494,-6.6961036,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003730,0,no_tumor,no_tumor,12.312871,-4.482663,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003735,0,no_tumor,no_tumor,8.646028,-4.0593715,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003736,0,no_tumor,no_tumor,5.9275837,-5.4649134,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003744,0,no_tumor,no_tumor,5.680214,-5.4074206,baseline,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000024,2,malignant,osteosarcoma,9.536864,2.8275182,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000030,2,malignant,other mt,0.96826226,9.692705,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000032,2,malignant,other mt,9.660034,2.7829509,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000033,2,malignant,osteosarcoma,0.57366973,8.828296,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000044,2,malignant,osteosarcoma,0.82287836,9.497252,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000045,2,malignant,osteosarcoma,0.84386843,9.566861,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000049,2,malignant,osteosarcoma,0.6091739,8.536089,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000050,2,malignant,osteosarcoma,0.6410866,9.178674,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000052,2,malignant,osteosarcoma,0.81631154,9.479765,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000055,2,malignant,osteosarcoma,0.7040532,9.31073,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000057,2,malignant,osteosarcoma,0.9347089,9.655718,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000059,2,malignant,osteosarcoma,0.73797786,9.347802,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000064,2,malignant,osteosarcoma,0.76831144,9.436447,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000066,2,malignant,osteosarcoma,0.6226478,9.071603,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000071,2,malignant,osteosarcoma,0.54969084,8.489476,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000077,2,malignant,osteosarcoma,9.344985,2.2331316,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000079,2,malignant,osteosarcoma,0.8215753,9.501882,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000082,2,malignant,osteosarcoma,0.90067935,9.604541,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000087,2,malignant,osteosarcoma,0.918038,9.635214,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000102,2,malignant,osteosarcoma,0.9554548,9.677868,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000108,2,malignant,osteosarcoma,0.64659715,9.16061,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000110,2,malignant,osteosarcoma,0.91681635,9.625613,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000114,2,malignant,osteosarcoma,0.540938,8.972474,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000116,2,malignant,osteosarcoma,0.91400605,9.587364,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000124,2,malignant,osteosarcoma,0.8992179,9.608033,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000129,2,malignant,osteosarcoma,0.5983502,9.005221,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000156,2,malignant,osteosarcoma,0.6772164,9.228419,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000164,2,malignant,osteosarcoma,0.9067094,9.62664,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000169,2,malignant,osteosarcoma,0.8937634,9.612985,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000175,2,malignant,osteosarcoma,0.95992976,9.679772,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000176,2,malignant,osteosarcoma,0.9536962,9.672814,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000185,2,malignant,osteosarcoma,0.705015,9.304397,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000193,2,malignant,osteosarcoma,0.8615918,9.569264,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000197,2,malignant,osteosarcoma,0.5751461,8.435758,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000199,2,malignant,osteosarcoma,0.94456077,9.660821,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000209,2,malignant,osteosarcoma,0.5769954,8.770566,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000211,2,malignant,other mt,5.134299,1.9111748,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000219,2,malignant,osteosarcoma,0.9663613,9.693369,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000221,2,malignant,other mt,9.034095,1.6967772,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000222,1,benign,synovial osteochondroma,8.572935,1.7580256,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000232,2,malignant,osteosarcoma,0.67436934,9.232667,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000234,1,benign,giant cell tumor,3.9569607,1.8547107,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000238,1,benign,other bt,4.0281854,1.9452877,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000240,1,benign,osteochondroma,4.249567,1.9380301,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000241,1,benign,osteochondroma,5.9740376,1.7687899,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000244,1,benign,osteochondroma,12.066235,2.9158115,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000245,1,benign,simple bone cyst,4.8132257,1.6027033,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000248,1,benign,giant cell tumor,6.133591,1.6808164,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000255,1,benign,osteochondroma,6.878525,1.4497154,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000260,1,benign,osteochondroma,9.998757,2.7751112,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000262,1,benign,osteochondroma,9.432465,1.7881495,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000266,1,benign,osteochondroma,4.370109,1.5145214,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000271,1,benign,osteochondroma,7.6489286,1.3953152,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000276,1,benign,osteochondroma,4.54272,1.5547628,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000278,1,benign,osteochondroma,12.315038,3.6257608,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000287,1,benign,simple bone cyst,6.3970504,1.4252944,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000290,1,benign,giant cell tumor,11.075774,2.80141,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000297,1,benign,osteochondroma,4.869407,1.6445153,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000298,1,benign,multiple osteochondromas,6.48254,1.5337085,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000299,1,benign,multiple osteochondromas,3.882194,1.6661731,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000304,1,benign,osteochondroma,6.555455,2.0296435,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000310,1,benign,osteochondroma,4.7592,1.4378545,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000313,1,benign,osteochondroma,6.101226,1.9129949,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000317,1,benign,osteochondroma,6.6182218,1.7943164,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000323,1,benign,osteochondroma,7.5683527,1.4019732,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000332,1,benign,giant cell tumor,5.995592,1.726464,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000340,1,benign,osteochondroma,11.353146,3.1211078,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000343,1,benign,osteochondroma,8.184107,1.644533,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000351,1,benign,osteochondroma,9.191613,1.9390934,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000353,1,benign,osteochondroma,7.3531404,1.2965292,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000354,1,benign,osteochondroma,8.391877,1.7770755,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000359,1,benign,osteochondroma,11.707352,3.075492,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000364,1,benign,osteochondroma,4.071977,1.7167255,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000366,1,benign,osteochondroma,7.81008,1.4506352,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000368,1,benign,osteochondroma,7.3132777,1.5099602,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000375,1,benign,multiple osteochondromas,5.6275935,1.6671557,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000378,1,benign,osteochondroma,6.2460103,1.8286154,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000381,1,benign,osteochondroma,4.033794,1.7412084,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000383,1,benign,osteochondroma,7.565252,1.4171017,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000411,1,benign,simple bone cyst,10.006573,2.5926993,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000412,1,benign,osteofibroma,4.5601516,1.5937706,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000423,1,benign,osteochondroma,6.28685,1.8697317,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000426,1,benign,osteochondroma,4.3825026,1.582594,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000430,1,benign,osteochondroma,4.12525,1.6674275,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000431,1,benign,osteochondroma,4.4419837,1.5413715,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000433,1,benign,simple bone cyst,9.595289,2.085653,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000436,1,benign,osteofibroma,6.4205637,1.4510039,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000439,1,benign,osteochondroma,11.207711,2.440468,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000452,1,benign,multiple osteochondromas,8.017785,1.6150681,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000459,1,benign,giant cell tumor,4.790012,1.5642563,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000462,1,benign,osteochondroma,5.728886,1.7323408,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000465,1,benign,giant cell tumor,5.4863687,1.7626646,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000478,1,benign,multiple osteochondromas,4.2173843,1.7377062,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000482,1,benign,osteochondroma,4.217396,1.581746,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000483,1,benign,osteochondroma,6.588976,1.7172881,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000487,1,benign,osteochondroma,11.088228,3.0369506,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000495,1,benign,osteochondroma,6.323665,1.9077017,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000498,1,benign,osteochondroma,9.044448,1.91653,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000507,1,benign,osteochondroma,7.9664454,1.8466781,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000515,1,benign,other bt,6.224917,1.6273729,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000523,1,benign,osteochondroma,7.411535,1.431967,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000527,1,benign,osteofibroma,10.377068,2.702915,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000528,1,benign,osteochondroma,7.4577765,1.4524628,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000529,1,benign,osteochondroma,7.9276776,1.5121346,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000530,1,benign,simple bone cyst,6.44708,1.979843,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000543,1,benign,osteofibroma,9.948239,1.9184594,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000553,1,benign,simple bone cyst,3.9180021,1.9324714,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000555,1,benign,giant cell tumor,4.036855,1.9572132,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000559,1,benign,simple bone cyst,9.443213,1.9892633,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000568,1,benign,multiple osteochondromas,10.945603,3.8723238,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000571,1,benign,multiple osteochondromas,8.269483,1.690793,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000574,1,benign,multiple osteochondromas,4.145693,1.7428159,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000579,1,benign,osteofibroma,4.8970814,1.3704503,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000583,1,benign,osteofibroma,5.2911305,1.6239611,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000584,1,benign,osteofibroma,4.4578524,1.6475626,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000585,1,benign,simple bone cyst,6.672665,2.0431828,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000590,1,benign,simple bone cyst,6.463438,2.025426,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000597,1,benign,osteochondroma,11.383755,2.5936377,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000600,1,benign,simple bone cyst,11.561131,4.0776753,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000606,1,benign,osteochondroma,4.383586,2.0169606,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000614,1,benign,osteofibroma,4.0058136,1.8522053,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000619,1,benign,osteochondroma,6.1928906,1.8836856,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000623,1,benign,simple bone cyst,6.194273,1.747255,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000625,1,benign,simple bone cyst,10.043637,2.3714635,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000627,1,benign,osteochondroma,6.0463233,1.4174731,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000629,1,benign,simple bone cyst,12.372691,3.743038,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000632,1,benign,osteochondroma,8.266838,1.720755,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000650,1,benign,synovial osteochondroma,9.37723,1.8172779,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000651,1,benign,synovial osteochondroma,6.9299664,1.4262825,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000652,1,benign,osteochondroma,9.548993,2.0217087,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000655,1,benign,simple bone cyst,5.8879747,1.6885338,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000662,1,benign,multiple osteochondromas,3.6260514,1.9137843,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000666,1,benign,multiple osteochondromas,0.58091915,9.072694,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000667,1,benign,multiple osteochondromas,7.2114124,1.5191028,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000671,1,benign,multiple osteochondromas,10.021247,2.455153,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000674,1,benign,simple bone cyst,6.115762,1.5460994,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000677,1,benign,simple bone cyst,5.9200187,1.4258128,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000679,1,benign,osteochondroma,5.2994018,1.6567503,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000680,1,benign,simple bone cyst,12.511247,4.093588,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000681,1,benign,osteochondroma,3.9825325,1.7229407,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000702,1,benign,simple bone cyst,6.2789216,1.9952533,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000708,1,benign,osteochondroma,9.520964,2.139467,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000712,1,benign,osteochondroma,7.4275413,1.5166222,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000717,1,benign,multiple osteochondromas,3.6981273,1.786588,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000722,1,benign,simple bone cyst,6.4008536,1.9322283,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000723,1,benign,osteochondroma,6.0085726,1.9020904,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000725,1,benign,osteochondroma,6.4329467,1.9568151,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000731,1,benign,osteochondroma,10.54184,1.9343593,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000738,1,benign,osteochondroma,6.2352695,1.8995746,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000740,1,benign,simple bone cyst,11.124956,2.9902368,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000744,1,benign,osteochondroma,8.8634205,1.8891255,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000747,1,benign,osteochondroma,3.9531863,1.7607256,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000757,1,benign,simple bone cyst,6.044984,1.503909,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000763,1,benign,osteochondroma,5.2566767,1.6568595,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000775,1,benign,osteochondroma,6.198941,1.4030075,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000778,1,benign,multiple osteochondromas,4.2111483,1.7041953,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000784,1,benign,osteochondroma,4.3579445,1.4877107,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000786,1,benign,simple bone cyst,11.933791,2.6718767,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000788,1,benign,other bt,9.845195,2.137208,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000803,1,benign,giant cell tumor,0.47688985,8.355479,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000808,1,benign,simple bone cyst,0.65916836,9.116065,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000812,1,benign,giant cell tumor,5.184126,1.4143142,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000817,1,benign,multiple osteochondromas,3.550366,1.6469737,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000818,1,benign,multiple osteochondromas,3.944707,1.6130241,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000819,1,benign,giant cell tumor,7.060759,1.3097178,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000827,1,benign,giant cell tumor,8.657802,1.498496,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000839,1,benign,giant cell tumor,3.570421,1.9214801,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000843,1,benign,osteochondroma,8.096775,1.3421736,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000846,1,benign,osteochondroma,6.8768406,1.4131277,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000847,1,benign,osteochondroma,6.481501,1.3857528,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000848,1,benign,osteochondroma,5.9478374,1.992513,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000865,1,benign,osteochondroma,7.7481265,1.5648518,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000870,1,benign,osteochondroma,5.818008,1.9569037,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000882,1,benign,osteochondroma,3.9003768,1.7108704,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000888,1,benign,osteochondroma,4.683244,1.6048373,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000891,1,benign,osteochondroma,5.24941,1.6991974,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000895,1,benign,osteochondroma,3.9831905,1.9816101,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000904,1,benign,osteochondroma,4.908993,2.0048215,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000907,1,benign,osteochondroma,3.6341763,1.9944798,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000909,1,benign,osteochondroma,8.868953,1.7691075,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000911,1,benign,osteochondroma,4.978735,1.7210741,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000915,1,benign,multiple osteochondromas,5.298756,1.6128017,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000922,1,benign,osteochondroma,5.3553033,1.9279923,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000923,1,benign,osteochondroma,4.4883375,1.6085263,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000924,1,benign,osteochondroma,5.5128274,1.764156,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000926,1,benign,osteochondroma,4.822642,1.5507883,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000935,1,benign,osteochondroma,4.2750187,1.5818986,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000939,1,benign,multiple osteochondromas,4.6177893,2.1472616,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000940,1,benign,multiple osteochondromas,4.6926794,2.10546,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000941,1,benign,multiple osteochondromas,5.8654943,1.9980052,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000942,1,benign,multiple osteochondromas,4.652851,1.7126298,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000963,1,benign,multiple osteochondromas,5.5847306,1.8818132,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000967,1,benign,multiple osteochondromas,5.637469,1.8242732,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000980,1,benign,osteochondroma,6.922571,1.4611683,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000989,1,benign,osteochondroma,4.007051,1.8056376,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000990,1,benign,osteochondroma,7.3141475,1.5098798,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000991,1,benign,osteochondroma,3.7437296,1.8999063,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000994,1,benign,multiple osteochondromas,4.055193,2.039966,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000997,1,benign,multiple osteochondromas,3.6298964,1.9900838,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG000998,1,benign,multiple osteochondromas,3.7355871,1.9792107,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001009,1,benign,multiple osteochondromas,0.67849565,8.297925,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001023,1,benign,osteochondroma,6.9727197,1.3937733,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001024,1,benign,osteochondroma,9.563195,1.9390992,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001027,1,benign,osteochondroma,4.7744126,1.7615267,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001028,1,benign,osteochondroma,3.587956,1.9904844,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001030,1,benign,other bt,4.0558586,2.0677242,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001038,1,benign,osteochondroma,6.6765723,1.3286799,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001051,1,benign,other bt,3.426522,1.6264712,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001053,1,benign,osteochondroma,5.9828987,1.4904162,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001054,1,benign,osteochondroma,3.775658,1.8283703,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001062,1,benign,osteochondroma,4.502268,1.589621,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001074,1,benign,other bt,6.6521387,1.9146272,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001078,1,benign,multiple osteochondromas,4.1286254,1.8099245,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001079,1,benign,multiple osteochondromas,4.460531,2.1154606,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001080,1,benign,multiple osteochondromas,4.097954,2.1339908,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001081,1,benign,multiple osteochondromas,4.8483925,2.050293,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001088,1,benign,multiple osteochondromas,4.5141535,2.1377676,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001092,1,benign,multiple osteochondromas,4.253635,1.9824274,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001100,1,benign,multiple osteochondromas,5.0639043,1.6250188,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001102,1,benign,multiple osteochondromas,4.3820214,1.6616951,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001113,1,benign,osteochondroma,5.3447437,1.6177264,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001125,1,benign,osteochondroma,10.853882,2.2170858,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001129,1,benign,osteochondroma,5.6622295,1.4630687,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001134,1,benign,other bt,6.0433435,1.530867,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001135,1,benign,other bt,5.736753,1.5010695,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001140,1,benign,osteochondroma,5.198754,1.9784378,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001142,1,benign,multiple osteochondromas,4.168603,1.8999525,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001149,1,benign,other bt,5.9015603,1.8458139,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001150,1,benign,other bt,6.922675,1.4631813,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001156,1,benign,other bt,5.7002583,1.8516814,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001158,1,benign,osteochondroma,6.4593515,1.7248825,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001160,1,benign,osteochondroma,4.2067094,1.6460427,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001173,1,benign,multiple osteochondromas,3.5192583,1.8993069,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001191,1,benign,synovial osteochondroma,5.078889,1.7114158,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001192,1,benign,osteochondroma,4.216649,2.0919964,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001199,1,benign,synovial osteochondroma,5.2349176,1.4983795,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001200,1,benign,osteochondroma,3.6027105,1.9885211,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001204,1,benign,synovial osteochondroma,6.047617,1.952418,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001205,1,benign,synovial osteochondroma,5.356914,1.767456,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001210,1,benign,synovial osteochondroma,4.469528,2.0111005,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001218,1,benign,osteochondroma,6.415121,1.3674614,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001219,1,benign,osteochondroma,4.879215,2.0187156,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001222,1,benign,synovial osteochondroma,0.71986943,8.416626,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001223,1,benign,osteochondroma,3.943557,1.8490183,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001230,1,benign,synovial osteochondroma,5.0987434,1.6421585,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001231,1,benign,osteochondroma,8.136058,1.7101107,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001234,1,benign,synovial osteochondroma,7.2054405,1.4620068,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001235,1,benign,osteochondroma,5.398206,1.8906758,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001242,1,benign,synovial osteochondroma,7.173944,1.4219284,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001247,1,benign,osteochondroma,5.013168,1.9868593,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001249,1,benign,other bt,7.1356707,1.5060748,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001253,1,benign,osteochondroma,4.109083,1.5697241,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001256,1,benign,osteochondroma,5.4359255,1.9922087,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001263,1,benign,osteochondroma,4.6635447,1.5687063,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001277,1,benign,osteochondroma,5.3772063,1.951072,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001278,1,benign,osteochondroma,4.986578,1.9297158,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001287,1,benign,other bt,5.176984,1.4728197,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001291,1,benign,osteochondroma,4.3197026,2.1524677,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001293,1,benign,osteochondroma,4.3651896,1.606839,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001300,1,benign,osteochondroma,3.7254505,1.6215298,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001303,1,benign,multiple osteochondromas,4.852645,1.8842245,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001304,1,benign,multiple osteochondromas,5.144437,1.819406,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001306,1,benign,multiple osteochondromas,4.7347655,2.0569968,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001314,1,benign,other bt,6.7165136,1.4655466,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001322,1,benign,osteochondroma,6.3160343,1.930912,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001330,1,benign,osteofibroma,5.188334,1.970077,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001332,1,benign,osteofibroma,6.893508,1.6619489,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001334,1,benign,osteochondroma,9.857739,1.7555376,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001335,1,benign,osteochondroma,5.0031962,1.7230847,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001346,1,benign,multiple osteochondromas,5.950494,1.4404699,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001348,1,benign,multiple osteochondromas,5.0225077,1.7521231,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001352,2,malignant,osteosarcoma,0.9361397,9.645351,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001355,1,benign,simple bone cyst,3.6946757,1.893783,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001356,1,benign,multiple osteochondromas,4.3566766,1.7347529,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001357,1,benign,multiple osteochondromas,3.538286,1.6296967,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001361,1,benign,osteochondroma,5.7448297,1.573596,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001364,2,malignant,osteosarcoma,0.69489413,9.271129,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001368,1,benign,osteochondroma,10.400244,2.2672725,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001376,2,malignant,osteosarcoma,0.84414685,9.540838,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001379,2,malignant,other mt,9.9400425,2.1862462,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001385,2,malignant,osteosarcoma,0.91490877,9.614834,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001392,1,benign,osteochondroma,6.9987516,1.3794203,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001401,1,benign,giant cell tumor,3.7859137,1.8427136,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001409,2,malignant,osteosarcoma,0.94544685,9.661552,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001414,2,malignant,osteosarcoma,0.6715471,9.254707,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001416,1,benign,multiple osteochondromas,3.8003,1.9453515,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001418,1,benign,osteochondroma,5.1868057,1.6314191,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001419,2,malignant,osteosarcoma,0.6593828,8.494553,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001421,1,benign,osteochondroma,6.750576,1.4747463,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001422,1,benign,osteochondroma,4.2894816,1.64725,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001423,1,benign,osteochondroma,5.7141905,1.4923904,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001424,1,benign,multiple osteochondromas,4.246021,1.8754246,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001425,1,benign,osteochondroma,9.806123,1.887543,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001428,1,benign,osteochondroma,4.6679893,1.3545679,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001430,2,malignant,osteosarcoma,9.944695,2.558528,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001435,1,benign,simple bone cyst,3.426695,1.6265624,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001436,1,benign,simple bone cyst,0.6613748,8.401023,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001439,2,malignant,other mt,0.62956953,9.146285,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001447,1,benign,osteochondroma,3.3425055,1.6122991,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001450,1,benign,osteochondroma,0.7398283,8.444788,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001463,1,benign,simple bone cyst,3.7077563,1.663096,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001470,1,benign,osteochondroma,5.4403563,1.586754,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001477,1,benign,multiple osteochondromas,5.095292,1.4713206,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001478,1,benign,multiple osteochondromas,3.7966473,1.8687364,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001483,2,malignant,osteosarcoma,11.305002,2.636717,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001486,2,malignant,osteosarcoma,0.9536342,9.671454,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001494,1,benign,giant cell tumor,7.942557,1.4727905,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001499,1,benign,giant cell tumor,9.324375,1.7803692,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001501,1,benign,giant cell tumor,5.831259,1.5615702,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001504,2,malignant,osteosarcoma,0.9684957,9.686093,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001513,1,benign,giant cell tumor,7.00695,1.3353325,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001523,1,benign,simple bone cyst,7.263138,1.4780477,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001526,1,benign,giant cell tumor,5.284473,1.6356691,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001528,1,benign,multiple osteochondromas,3.55453,1.9432282,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001530,1,benign,multiple osteochondromas,6.5997543,1.4182887,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001555,1,benign,multiple osteochondromas,4.0931754,1.9537051,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001556,1,benign,multiple osteochondromas,4.209872,1.7620505,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001564,1,benign,multiple osteochondromas,3.4497664,1.8623776,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001571,1,benign,osteochondroma,3.679648,1.9487814,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001574,2,malignant,osteosarcoma,0.73436886,9.342726,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001580,1,benign,giant cell tumor,7.3379326,1.4384742,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001591,1,benign,multiple osteochondromas,3.4872973,1.6041881,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001593,1,benign,osteochondroma,3.8642793,1.5711938,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001596,1,benign,simple bone cyst,3.8110256,1.5272071,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001599,2,malignant,other mt,0.4968027,8.3315935,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001623,1,benign,osteochondroma,12.749884,3.9111729,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001626,2,malignant,osteosarcoma,0.8310336,9.5426,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001627,1,benign,simple bone cyst,5.369662,1.4871708,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001632,1,benign,simple bone cyst,10.144983,1.8037955,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001636,1,benign,multiple osteochondromas,3.5057442,1.6563832,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001637,1,benign,multiple osteochondromas,0.4754028,8.279547,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001645,1,benign,osteofibroma,0.7271493,8.191649,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001647,2,malignant,osteosarcoma,0.8770041,9.583484,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001653,1,benign,osteofibroma,10.466301,2.1301184,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001662,1,benign,multiple osteochondromas,3.7338552,1.9483585,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001669,1,benign,multiple osteochondromas,4.3505635,1.5663297,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001671,1,benign,synovial osteochondroma,10.026311,3.021375,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001675,2,malignant,osteosarcoma,0.76595616,9.391681,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001679,1,benign,simple bone cyst,6.5628085,1.361646,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001681,2,malignant,osteosarcoma,3.461742,1.6065749,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001688,1,benign,multiple osteochondromas,4.921889,1.3787291,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001692,1,benign,multiple osteochondromas,3.8809555,1.8597552,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001694,1,benign,simple bone cyst,3.9505703,1.5271405,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001700,1,benign,giant cell tumor,3.393406,1.7111528,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001710,1,benign,osteofibroma,4.883451,1.528411,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001713,1,benign,multiple osteochondromas,3.4289775,1.763365,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001717,2,malignant,other mt,9.196478,2.345438,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001719,1,benign,osteofibroma,3.3830788,1.6021645,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001739,1,benign,simple bone cyst,4.4137044,1.5842073,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001741,2,malignant,other mt,0.59788686,9.028935,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001758,1,benign,other bt,6.981325,1.344928,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001769,1,benign,other bt,10.930187,2.3237991,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001770,1,benign,other bt,0.8943145,9.58373,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001774,1,benign,osteochondroma,7.697098,1.6028705,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001775,1,benign,osteochondroma,6.3404756,1.5468721,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001779,1,benign,osteochondroma,4.964701,1.3382661,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001780,1,benign,osteochondroma,5.8153906,1.488337,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001782,1,benign,other bt,7.9196186,1.6592929,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001786,1,benign,osteochondroma,4.432992,1.5332742,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001807,1,benign,other bt,8.524904,1.7110925,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001818,1,benign,other bt,7.9315586,1.6527784,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001822,1,benign,other bt,10.411148,2.0698855,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001830,1,benign,multiple osteochondromas,5.2831907,1.5898051,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001838,2,malignant,other mt,5.43417,1.4347869,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001845,1,benign,other bt,0.53944093,8.864394,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001850,1,benign,simple bone cyst,3.7412102,1.6262797,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001854,1,benign,simple bone cyst,6.0138707,1.3501637,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001856,1,benign,simple bone cyst,3.6214035,1.7282567,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001858,1,benign,multiple osteochondromas,7.173505,1.3119223,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001861,1,benign,multiple osteochondromas,6.510303,1.5044525,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001863,1,benign,multiple osteochondromas,6.4067936,2.007443,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001864,1,benign,multiple osteochondromas,7.789748,1.6044576,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001866,2,malignant,other mt,5.896706,1.4288204,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001867,2,malignant,osteosarcoma,0.58630526,8.995262,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001883,0,no_tumor,no_tumor,4.3444104,2.15506,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001891,0,no_tumor,no_tumor,8.939291,1.8940502,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001897,0,no_tumor,no_tumor,11.630104,3.4244657,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001898,0,no_tumor,no_tumor,11.807313,3.8405395,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001900,0,no_tumor,no_tumor,11.361413,3.0507307,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001911,0,no_tumor,no_tumor,11.748932,3.0352333,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001912,0,no_tumor,no_tumor,11.46849,3.4632018,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001917,0,no_tumor,no_tumor,12.463457,3.8745623,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001919,0,no_tumor,no_tumor,11.027916,2.5065837,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001924,0,no_tumor,no_tumor,9.915491,2.1213055,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001927,0,no_tumor,no_tumor,12.746005,3.9285638,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001931,0,no_tumor,no_tumor,11.926519,3.0714657,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001933,0,no_tumor,no_tumor,11.4563465,2.487233,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001935,0,no_tumor,no_tumor,11.756397,4.142834,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001937,0,no_tumor,no_tumor,11.909478,4.1250277,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001938,0,no_tumor,no_tumor,10.87436,3.8224456,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001941,0,no_tumor,no_tumor,11.306095,3.7644227,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001944,0,no_tumor,no_tumor,11.349127,3.1485734,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001946,0,no_tumor,no_tumor,12.2022505,3.2340007,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001967,0,no_tumor,no_tumor,11.406451,3.189758,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001968,0,no_tumor,no_tumor,11.519189,2.5565553,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001969,0,no_tumor,no_tumor,10.667748,2.5158567,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001975,0,no_tumor,no_tumor,12.426131,3.9966068,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001977,0,no_tumor,no_tumor,11.00446,3.4880095,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001983,0,no_tumor,no_tumor,12.118675,3.5690022,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001991,0,no_tumor,no_tumor,10.822393,3.8080528,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001992,0,no_tumor,no_tumor,9.7485075,2.4430957,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG001996,0,no_tumor,no_tumor,12.026375,4.1139975,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002003,0,no_tumor,no_tumor,12.176149,3.7313724,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002009,0,no_tumor,no_tumor,10.213916,3.1514778,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002030,0,no_tumor,no_tumor,9.879762,2.7290485,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002031,0,no_tumor,no_tumor,11.107074,2.2968013,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002036,0,no_tumor,no_tumor,11.598212,4.0460386,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002038,0,no_tumor,no_tumor,10.76418,3.7364438,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002041,0,no_tumor,no_tumor,9.606578,2.0351076,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002043,0,no_tumor,no_tumor,11.354783,2.900028,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002052,0,no_tumor,no_tumor,10.84206,3.8141437,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002053,0,no_tumor,no_tumor,11.438937,3.5781333,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002060,0,no_tumor,no_tumor,9.94427,1.8956375,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002066,0,no_tumor,no_tumor,12.580149,3.9880486,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002067,0,no_tumor,no_tumor,9.080208,1.8881884,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002071,0,no_tumor,no_tumor,11.556857,4.011021,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002086,0,no_tumor,no_tumor,11.330727,3.1321433,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002088,0,no_tumor,no_tumor,11.718119,3.4967306,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002099,0,no_tumor,no_tumor,12.4798765,3.7652392,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002105,0,no_tumor,no_tumor,11.453374,3.1203773,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002107,0,no_tumor,no_tumor,8.911881,1.9535573,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002108,0,no_tumor,no_tumor,11.323736,3.114455,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002112,0,no_tumor,no_tumor,11.631023,3.595512,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002115,0,no_tumor,no_tumor,11.232112,3.169958,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002119,0,no_tumor,no_tumor,12.535418,3.883711,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002127,0,no_tumor,no_tumor,11.724584,3.523614,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002129,0,no_tumor,no_tumor,11.935564,3.3389227,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002134,0,no_tumor,no_tumor,12.634325,3.9599986,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002138,0,no_tumor,no_tumor,8.880861,1.9293042,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002139,0,no_tumor,no_tumor,11.357317,3.9091496,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002142,0,no_tumor,no_tumor,10.791591,2.896195,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002143,0,no_tumor,no_tumor,12.427701,3.8563056,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002154,0,no_tumor,no_tumor,12.047301,3.133653,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002157,0,no_tumor,no_tumor,11.549281,2.4835877,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002165,0,no_tumor,no_tumor,8.723627,1.5564525,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002166,0,no_tumor,no_tumor,11.893971,3.3237042,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002168,0,no_tumor,no_tumor,12.367519,3.7706976,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002171,0,no_tumor,no_tumor,10.249385,2.4373102,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002174,0,no_tumor,no_tumor,11.3097925,3.0559618,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002177,0,no_tumor,no_tumor,11.669762,3.1609945,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002184,0,no_tumor,no_tumor,9.65008,1.9961087,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002192,0,no_tumor,no_tumor,12.483933,3.6001036,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002199,0,no_tumor,no_tumor,11.137863,3.0048528,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002200,0,no_tumor,no_tumor,11.167473,2.6719608,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002207,0,no_tumor,no_tumor,11.355065,3.0365033,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002210,0,no_tumor,no_tumor,11.499428,3.2404194,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002212,0,no_tumor,no_tumor,12.118229,3.7444823,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002218,0,no_tumor,no_tumor,12.562486,4.0224314,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002219,0,no_tumor,no_tumor,11.567703,2.8761957,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002220,0,no_tumor,no_tumor,12.053124,2.656979,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002221,0,no_tumor,no_tumor,12.118269,2.7199821,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002222,0,no_tumor,no_tumor,10.932163,2.1035209,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002229,0,no_tumor,no_tumor,10.51858,2.2480462,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002234,0,no_tumor,no_tumor,10.934387,2.6947825,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002235,0,no_tumor,no_tumor,11.591166,4.076842,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002239,0,no_tumor,no_tumor,10.354376,1.8794777,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002242,0,no_tumor,no_tumor,11.239082,2.9539363,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002248,0,no_tumor,no_tumor,11.772913,3.0059168,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002249,0,no_tumor,no_tumor,10.85242,3.7796447,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002250,0,no_tumor,no_tumor,10.982492,3.0284991,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002251,0,no_tumor,no_tumor,11.819611,3.7329464,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002262,0,no_tumor,no_tumor,11.551381,4.1065655,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002273,0,no_tumor,no_tumor,12.578299,4.052349,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002279,0,no_tumor,no_tumor,10.873631,2.9010491,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002283,0,no_tumor,no_tumor,9.803681,2.1775246,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002284,0,no_tumor,no_tumor,12.287242,3.8624434,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002288,0,no_tumor,no_tumor,11.517504,2.77791,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002290,0,no_tumor,no_tumor,12.502261,3.7847364,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002295,0,no_tumor,no_tumor,11.613089,3.3086958,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002297,0,no_tumor,no_tumor,11.006085,2.5519457,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002300,0,no_tumor,no_tumor,10.844487,2.9135945,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002301,0,no_tumor,no_tumor,9.97958,2.195347,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002306,0,no_tumor,no_tumor,12.298016,3.860637,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002318,0,no_tumor,no_tumor,11.746285,3.9361265,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002321,0,no_tumor,no_tumor,11.610253,2.7944145,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002336,0,no_tumor,no_tumor,10.005431,1.9802142,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002347,0,no_tumor,no_tumor,11.850072,2.6927915,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002349,0,no_tumor,no_tumor,11.87122,4.148978,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002350,0,no_tumor,no_tumor,11.517286,2.74639,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002351,0,no_tumor,no_tumor,11.260975,2.6305044,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002353,0,no_tumor,no_tumor,11.267322,3.8993788,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002358,0,no_tumor,no_tumor,10.1061325,2.3663502,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002363,0,no_tumor,no_tumor,12.012751,2.735065,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002365,0,no_tumor,no_tumor,10.738521,2.2054975,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002374,0,no_tumor,no_tumor,10.515156,2.464375,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002386,0,no_tumor,no_tumor,11.635046,3.540936,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002394,0,no_tumor,no_tumor,11.075213,3.8216274,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002395,0,no_tumor,no_tumor,11.523705,3.712245,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002396,0,no_tumor,no_tumor,12.2879305,4.1182427,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002400,0,no_tumor,no_tumor,8.414083,1.721867,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002402,0,no_tumor,no_tumor,12.321694,3.455959,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002406,0,no_tumor,no_tumor,12.084747,2.9474344,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002411,0,no_tumor,no_tumor,11.593219,2.9116368,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002412,0,no_tumor,no_tumor,11.46386,3.33907,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002416,0,no_tumor,no_tumor,11.298445,2.6031191,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002420,0,no_tumor,no_tumor,8.6760435,1.9542601,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002422,0,no_tumor,no_tumor,11.704328,3.3021371,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002429,0,no_tumor,no_tumor,10.510658,1.935262,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002446,0,no_tumor,no_tumor,9.968034,2.328429,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002450,0,no_tumor,no_tumor,11.186056,2.5038567,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002451,0,no_tumor,no_tumor,11.197471,3.5005355,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002452,0,no_tumor,no_tumor,11.860684,2.701679,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002456,0,no_tumor,no_tumor,12.477385,3.6214688,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002458,0,no_tumor,no_tumor,12.052163,4.0114837,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002459,0,no_tumor,no_tumor,10.853182,3.1190884,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002466,0,no_tumor,no_tumor,12.453223,3.32163,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002469,0,no_tumor,no_tumor,12.207997,4.004353,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002475,0,no_tumor,no_tumor,11.183885,3.021471,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002479,0,no_tumor,no_tumor,9.933183,1.7966515,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002481,0,no_tumor,no_tumor,11.273971,2.859966,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002482,0,no_tumor,no_tumor,11.937,3.6016555,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002486,0,no_tumor,no_tumor,12.549721,4.008048,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002487,0,no_tumor,no_tumor,12.509693,4.040407,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002489,0,no_tumor,no_tumor,7.604722,1.453859,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002494,0,no_tumor,no_tumor,11.754717,2.6973863,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002496,0,no_tumor,no_tumor,11.718328,2.5199049,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002499,0,no_tumor,no_tumor,11.152129,2.812282,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002518,0,no_tumor,no_tumor,12.060982,2.8895807,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002519,0,no_tumor,no_tumor,11.87101,2.9110856,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002536,0,no_tumor,no_tumor,11.293405,2.9764304,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002537,0,no_tumor,no_tumor,11.320764,3.8354921,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002547,0,no_tumor,no_tumor,12.6306095,4.0216193,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002548,0,no_tumor,no_tumor,10.117605,2.3942366,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002550,0,no_tumor,no_tumor,10.3990755,1.95111,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002561,0,no_tumor,no_tumor,9.554304,2.076667,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002562,0,no_tumor,no_tumor,10.584375,2.8232994,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002569,0,no_tumor,no_tumor,10.843884,3.0215993,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002573,0,no_tumor,no_tumor,10.959348,2.546996,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002574,0,no_tumor,no_tumor,12.454572,3.2634692,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002580,0,no_tumor,no_tumor,10.060348,1.9531298,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002582,0,no_tumor,no_tumor,10.958857,3.8075743,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002589,0,no_tumor,no_tumor,11.683606,2.6505237,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002590,0,no_tumor,no_tumor,11.043715,2.2176487,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002592,0,no_tumor,no_tumor,11.252641,3.1469777,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002611,0,no_tumor,no_tumor,12.429527,3.9121573,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002623,0,no_tumor,no_tumor,10.80519,2.1220684,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002624,0,no_tumor,no_tumor,10.568819,1.9252372,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002632,0,no_tumor,no_tumor,11.165905,2.3417103,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002633,0,no_tumor,no_tumor,11.548195,2.8116333,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002635,0,no_tumor,no_tumor,11.911501,2.7278535,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002650,0,no_tumor,no_tumor,12.431721,3.3989842,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002653,0,no_tumor,no_tumor,12.493768,3.4110374,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002660,0,no_tumor,no_tumor,11.013379,2.373887,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002661,0,no_tumor,no_tumor,11.92503,3.5238783,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002671,0,no_tumor,no_tumor,12.046754,3.6620772,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002678,0,no_tumor,no_tumor,11.659374,4.012922,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002680,0,no_tumor,no_tumor,11.370354,3.9579117,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002681,0,no_tumor,no_tumor,11.721643,2.774424,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002700,0,no_tumor,no_tumor,9.800755,2.6502352,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002704,0,no_tumor,no_tumor,9.670554,1.9824356,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002706,0,no_tumor,no_tumor,11.3739395,3.2383702,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002711,0,no_tumor,no_tumor,11.062031,2.6235898,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002727,0,no_tumor,no_tumor,12.425561,3.3359666,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002733,0,no_tumor,no_tumor,12.131332,2.727152,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002741,0,no_tumor,no_tumor,12.771145,3.8960905,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002749,0,no_tumor,no_tumor,11.544676,2.9852033,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002756,0,no_tumor,no_tumor,11.798394,4.179704,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002760,0,no_tumor,no_tumor,10.548096,1.8950568,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002766,0,no_tumor,no_tumor,7.9000406,1.4580591,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002767,0,no_tumor,no_tumor,7.7202287,1.418677,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002768,0,no_tumor,no_tumor,10.391681,2.5288932,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002769,0,no_tumor,no_tumor,11.119147,3.6270602,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002772,0,no_tumor,no_tumor,12.450485,3.4942884,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002774,0,no_tumor,no_tumor,10.634596,1.9520397,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002783,0,no_tumor,no_tumor,12.132008,2.8811014,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002785,0,no_tumor,no_tumor,11.546252,2.6676154,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002804,0,no_tumor,no_tumor,10.867223,2.0865824,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002808,0,no_tumor,no_tumor,12.40259,3.1372268,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002811,0,no_tumor,no_tumor,12.489105,3.2853856,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002814,0,no_tumor,no_tumor,11.532083,3.033245,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002818,0,no_tumor,no_tumor,11.028465,2.2940857,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002831,0,no_tumor,no_tumor,9.889235,2.307356,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002833,0,no_tumor,no_tumor,12.300177,3.0005107,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002834,0,no_tumor,no_tumor,9.427514,1.7507746,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002835,0,no_tumor,no_tumor,10.596295,2.2063055,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002836,0,no_tumor,no_tumor,10.755171,2.1283503,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002841,0,no_tumor,no_tumor,12.267322,3.815874,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002842,0,no_tumor,no_tumor,11.699067,3.9215293,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002857,0,no_tumor,no_tumor,12.257351,3.1193058,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002858,0,no_tumor,no_tumor,10.620665,1.9807541,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002862,0,no_tumor,no_tumor,12.605904,3.8193376,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002865,0,no_tumor,no_tumor,11.788213,2.4403963,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002872,0,no_tumor,no_tumor,10.941252,3.0356953,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002873,0,no_tumor,no_tumor,11.1216755,2.1251988,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002891,0,no_tumor,no_tumor,11.435802,3.3716834,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002901,0,no_tumor,no_tumor,12.5202265,3.4763358,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002915,0,no_tumor,no_tumor,11.460404,2.7039037,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002921,0,no_tumor,no_tumor,10.9607115,2.1319375,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002923,0,no_tumor,no_tumor,10.927481,2.9590726,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002926,0,no_tumor,no_tumor,12.553721,3.9962056,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002929,0,no_tumor,no_tumor,8.330094,1.4440037,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002931,0,no_tumor,no_tumor,11.585823,3.0373592,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002947,0,no_tumor,no_tumor,10.199444,2.308302,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002948,0,no_tumor,no_tumor,10.792047,2.4682748,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002951,0,no_tumor,no_tumor,9.396085,1.8121303,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002952,0,no_tumor,no_tumor,10.940098,2.4158459,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002955,0,no_tumor,no_tumor,11.805537,3.418774,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002956,0,no_tumor,no_tumor,11.57575,2.4215708,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002968,0,no_tumor,no_tumor,11.664769,3.568204,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002974,0,no_tumor,no_tumor,10.860315,2.9867744,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002978,0,no_tumor,no_tumor,11.714858,3.5201328,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002986,0,no_tumor,no_tumor,12.15032,3.548268,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002988,0,no_tumor,no_tumor,11.102952,1.9380026,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002989,0,no_tumor,no_tumor,12.775391,3.8831747,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002993,0,no_tumor,no_tumor,10.337324,2.4425757,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002996,0,no_tumor,no_tumor,12.125232,3.5645025,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG002999,0,no_tumor,no_tumor,11.828757,3.6876764,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003001,0,no_tumor,no_tumor,11.751056,2.5687864,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003002,0,no_tumor,no_tumor,12.520221,4.0467176,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003006,0,no_tumor,no_tumor,10.362908,2.4761553,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003008,0,no_tumor,no_tumor,9.611153,2.122602,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003013,0,no_tumor,no_tumor,11.573501,3.5954022,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003014,0,no_tumor,no_tumor,11.5603695,3.2466667,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003032,0,no_tumor,no_tumor,11.625325,2.6822822,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003033,0,no_tumor,no_tumor,11.601235,3.4743514,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003040,0,no_tumor,no_tumor,9.38061,1.7800335,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003041,0,no_tumor,no_tumor,11.4275255,2.394746,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003045,0,no_tumor,no_tumor,9.944919,2.189123,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003057,0,no_tumor,no_tumor,12.271528,3.9447153,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003064,0,no_tumor,no_tumor,12.691734,4.101783,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003068,0,no_tumor,no_tumor,11.831936,3.485551,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003074,0,no_tumor,no_tumor,11.071718,3.572525,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003077,0,no_tumor,no_tumor,10.002806,2.0193396,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003088,0,no_tumor,no_tumor,11.576502,4.1390243,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003094,0,no_tumor,no_tumor,12.472817,2.8834174,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003095,0,no_tumor,no_tumor,12.566068,3.8096762,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003099,0,no_tumor,no_tumor,6.6689024,1.8694961,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003107,0,no_tumor,no_tumor,12.007612,3.7509859,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003108,0,no_tumor,no_tumor,10.935628,2.0974998,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003126,0,no_tumor,no_tumor,10.472413,2.6542845,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003130,0,no_tumor,no_tumor,11.706815,3.9322548,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003133,0,no_tumor,no_tumor,11.279617,3.0541651,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003136,0,no_tumor,no_tumor,12.780342,3.9081135,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003144,0,no_tumor,no_tumor,11.615169,2.6789145,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003148,0,no_tumor,no_tumor,11.286725,3.1043255,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003151,0,no_tumor,no_tumor,12.322025,4.0112734,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003154,0,no_tumor,no_tumor,9.301815,1.8083909,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003155,0,no_tumor,no_tumor,10.950272,2.899686,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003163,0,no_tumor,no_tumor,12.431293,3.4313717,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003166,0,no_tumor,no_tumor,11.322776,2.9031322,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003173,0,no_tumor,no_tumor,11.867546,3.1988938,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003177,0,no_tumor,no_tumor,8.3458,1.7611177,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003184,0,no_tumor,no_tumor,12.376409,3.13409,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003185,0,no_tumor,no_tumor,11.434968,2.3929489,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003191,0,no_tumor,no_tumor,12.791937,3.8940425,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003194,0,no_tumor,no_tumor,11.300884,3.0135393,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003196,0,no_tumor,no_tumor,12.472514,4.106047,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003197,0,no_tumor,no_tumor,12.121014,3.0270658,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003204,0,no_tumor,no_tumor,10.67631,2.6027834,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003210,0,no_tumor,no_tumor,12.147025,4.037122,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003212,0,no_tumor,no_tumor,11.612635,3.7407026,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003218,0,no_tumor,no_tumor,12.441887,3.657546,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003219,0,no_tumor,no_tumor,11.866021,3.0647852,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003226,0,no_tumor,no_tumor,10.416025,2.4486146,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003228,0,no_tumor,no_tumor,12.529165,3.518645,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003229,0,no_tumor,no_tumor,10.017105,2.1613367,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003241,0,no_tumor,no_tumor,6.3797255,1.9992465,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003242,0,no_tumor,no_tumor,7.86155,1.689301,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003251,0,no_tumor,no_tumor,12.4337225,3.0571594,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003252,0,no_tumor,no_tumor,9.052899,1.7103717,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003270,0,no_tumor,no_tumor,12.528174,3.7734318,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003271,0,no_tumor,no_tumor,11.7426405,3.5540078,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003277,0,no_tumor,no_tumor,10.061273,2.2051508,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003285,0,no_tumor,no_tumor,11.297091,2.9920344,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003287,0,no_tumor,no_tumor,8.260436,1.7158991,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003294,0,no_tumor,no_tumor,10.991438,2.4012313,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003300,0,no_tumor,no_tumor,4.4088206,2.13609,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003308,0,no_tumor,no_tumor,11.6142,2.9932709,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003310,0,no_tumor,no_tumor,8.939556,1.7980864,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003313,0,no_tumor,no_tumor,10.9497385,3.124868,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003335,0,no_tumor,no_tumor,12.547606,3.1637704,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003344,0,no_tumor,no_tumor,11.327966,3.407638,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003348,0,no_tumor,no_tumor,7.045575,1.3853213,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003355,0,no_tumor,no_tumor,10.095242,3.0508802,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003364,0,no_tumor,no_tumor,10.788524,2.7527406,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003373,0,no_tumor,no_tumor,8.113622,1.6668663,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003384,0,no_tumor,no_tumor,10.784416,2.3442352,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003385,0,no_tumor,no_tumor,11.316649,3.1524045,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003387,0,no_tumor,no_tumor,7.3764963,1.5275477,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003393,0,no_tumor,no_tumor,10.85311,2.2368534,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003394,0,no_tumor,no_tumor,11.546935,3.5832255,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003405,0,no_tumor,no_tumor,10.116456,1.9364413,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003406,0,no_tumor,no_tumor,10.4565935,2.322105,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003409,0,no_tumor,no_tumor,9.296766,1.7744896,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003423,0,no_tumor,no_tumor,11.794602,3.694774,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003430,0,no_tumor,no_tumor,7.9684277,1.4537767,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003431,0,no_tumor,no_tumor,4.3895564,2.1783488,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003449,0,no_tumor,no_tumor,9.532348,2.7843592,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003450,0,no_tumor,no_tumor,12.394007,3.634673,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003451,0,no_tumor,no_tumor,12.410946,4.1250124,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003454,0,no_tumor,no_tumor,10.589715,2.7803702,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003456,0,no_tumor,no_tumor,5.5606284,1.6064247,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003459,0,no_tumor,no_tumor,11.871228,3.3045318,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003466,0,no_tumor,no_tumor,12.485914,2.9348762,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003467,0,no_tumor,no_tumor,11.2033615,3.8319504,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003470,0,no_tumor,no_tumor,6.4669504,2.0466347,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003483,0,no_tumor,no_tumor,7.894275,1.454177,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003485,0,no_tumor,no_tumor,9.549757,2.8813095,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003491,0,no_tumor,no_tumor,12.485921,2.9714046,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003494,0,no_tumor,no_tumor,12.523612,3.0187886,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003503,0,no_tumor,no_tumor,9.877847,1.8342416,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003506,0,no_tumor,no_tumor,12.6233,4.0340405,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003507,0,no_tumor,no_tumor,12.608933,3.5931413,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003517,0,no_tumor,no_tumor,11.651284,2.1841328,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003521,0,no_tumor,no_tumor,12.088702,2.7003586,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003524,0,no_tumor,no_tumor,10.801397,3.7228482,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003534,0,no_tumor,no_tumor,10.966508,3.665459,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003536,0,no_tumor,no_tumor,12.615663,3.9993043,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003538,0,no_tumor,no_tumor,11.560679,4.090969,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003540,0,no_tumor,no_tumor,12.722144,3.7974064,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003545,0,no_tumor,no_tumor,11.762975,2.5142353,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003553,0,no_tumor,no_tumor,11.043204,1.915963,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003554,0,no_tumor,no_tumor,11.138082,1.9406668,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003570,0,no_tumor,no_tumor,11.050793,2.1382468,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003572,0,no_tumor,no_tumor,11.658494,2.3433104,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003577,0,no_tumor,no_tumor,10.941199,1.8478863,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003585,0,no_tumor,no_tumor,12.497679,2.9142113,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003604,0,no_tumor,no_tumor,10.916709,3.406037,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003607,0,no_tumor,no_tumor,9.698892,2.3730254,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003608,0,no_tumor,no_tumor,9.9701,1.8398817,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003616,0,no_tumor,no_tumor,12.614303,3.2662768,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003625,0,no_tumor,no_tumor,12.032042,2.6503222,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003631,0,no_tumor,no_tumor,12.528084,3.247729,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003636,0,no_tumor,no_tumor,9.641605,1.932034,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003638,0,no_tumor,no_tumor,10.495249,1.979915,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003642,0,no_tumor,no_tumor,11.344389,2.2131107,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003646,0,no_tumor,no_tumor,9.988601,2.2993283,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003654,0,no_tumor,no_tumor,11.831378,2.6130998,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003657,0,no_tumor,no_tumor,10.289992,2.2945833,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003661,0,no_tumor,no_tumor,11.655406,2.2288773,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003664,0,no_tumor,no_tumor,7.7137623,1.5486784,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003665,0,no_tumor,no_tumor,11.336309,2.6056125,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003668,0,no_tumor,no_tumor,12.716134,3.9034345,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003672,0,no_tumor,no_tumor,12.542073,3.4167366,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003673,0,no_tumor,no_tumor,10.508101,2.1577067,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003678,0,no_tumor,no_tumor,10.747461,1.9974887,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003681,0,no_tumor,no_tumor,9.519873,1.8843061,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003682,0,no_tumor,no_tumor,10.87676,3.582729,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003688,0,no_tumor,no_tumor,11.01229,3.8921964,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003694,0,no_tumor,no_tumor,12.755694,3.8568225,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003695,0,no_tumor,no_tumor,12.206563,3.2167852,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003701,0,no_tumor,no_tumor,10.516892,2.1444535,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003710,0,no_tumor,no_tumor,12.626893,3.162067,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003712,0,no_tumor,no_tumor,10.777352,2.3507361,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003726,0,no_tumor,no_tumor,10.795373,2.3423471,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003728,0,no_tumor,no_tumor,6.679115,2.0512216,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003729,0,no_tumor,no_tumor,6.199495,1.2988312,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003730,0,no_tumor,no_tumor,9.925496,2.358265,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003735,0,no_tumor,no_tumor,10.3104515,2.1519058,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003736,0,no_tumor,no_tumor,6.8275747,1.3696488,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
+IMG003744,0,no_tumor,no_tumor,6.7480607,1.6173543,clahe,"EfficientNet-B6 (seed 42, fold 2)",efficientnet_b6,528,2,42
